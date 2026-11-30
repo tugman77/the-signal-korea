@@ -44,6 +44,10 @@
     {
       "number": 11,
       "sha256": "c4e273f513f3f6946eb447a944f05961791ff9dd52bc8a2bcdbddd3f98894a44"
+    },
+    {
+      "number": 12,
+      "sha256": "d670d93fe3acd381ac6b4a1ea071169fab0d3434e73d6db04a8659e27b6ae298"
     }
   ]
 }
