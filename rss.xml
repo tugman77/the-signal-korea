@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:18:45 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:19:30 +0900</lastBuildDate>
+    <item>
+      <title>카라벨 구리광산 개발비 66% 늘었다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-01-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-01-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>카라벨의 호주 구리광산 초기 투자비 추산이 이전보다 66% 늘었다. 사업성 평가가 나왔지만 자금 확보와 용수 인허가는 남아 있다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI 전력관리칩, 수요와 증설의 시차</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-01-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-01-1.html</guid>
+      <category>기술패권</category>
+      <description>욜그룹은 AI 데이터센터가 전력관리반도체 성장을 이끌 것으로 전망했다. 관련 공정 가격은 이미 올랐지만 신규 설비의 본격 양산까지는 시간이 남아 있다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>SK온 유럽 추가수주, 다음 변수는 각형</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-01-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-01-2.html</guid>
+      <category>산업전략</category>
+      <description>SK온이 폭스바겐 배터리 추가 물량을 확보했다는 보도가 나왔다. 유럽 공장의 생산 확대와 별개로 향후 각형 배터리 공급 여부는 남은 변수다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>삼성·SK, 일본 소부장 협력 넓히는 이유</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-11-30-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌분석</category>
       <description>한국을 포함한 9개국이 AI 공급망 동맹을 구성했다는 보도가 나왔다. 동맹 범위 밖 공급처와의 거래에 새로운 검토 기준이 생길 수 있다.</description>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 반도체 규제 강화, 중국의 맞대응 카드는</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-21-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-21-0.html</guid>
-      <category>기술패권</category>
-      <description>미국이 대중국 반도체 수출통제를 강화하자 중국이 맞대응 수단을 모색하고 있다. 조달 담당자는 중국산 부품·소재 의존 계약의 불확실성을 점검할 시점이다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 인프라 조달, 반도체 너머로 범위 넓어진다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-21-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-21-1.html</guid>
-      <category>산업전략</category>
-      <description>AI 투자 수요가 반도체 칩에 그치지 않고 전력·에너지·소재 등 주변 공급망으로 확산되고 있다. 데이터센터 장비 조달 담당자는 규제 대상 품목 범위가 어디까지인지 확인할 필요가 있다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미중 AI 패권 경쟁, 정상 외교와 별개로 심화</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-21-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-21-2.html</guid>
-      <category>글로벌분석</category>
-      <description>트럼프·시진핑 간 외교 접촉에도 불구하고 미중 기술 패권 경쟁은 오히려 격화되고 있다는 분석이 나왔다. 조달 담당자는 외교 분위기와 실제 규제 움직임을 구분해서 볼 필요가 있다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
