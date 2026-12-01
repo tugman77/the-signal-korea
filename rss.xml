@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:19:30 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:19:05 +0900</lastBuildDate>
+    <item>
+      <title>흑연광산 부채 줄였지만 재가동은 제자리</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-02-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-02-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>노던그래파이트가 부채와 이자 부담을 줄였지만 퀘벡 흑연광산은 멈춰 있다. 신규 현금과 구매자가 확보되지 않아 재가동 시점은 불확실하다.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 보행로봇 수출통제, 관절과 SW까지</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-02-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-02-1.html</guid>
+      <category>기술패권</category>
+      <description>중국이 일정 성능의 보행로봇과 전용 관절·소프트웨어·기술에 수출 허가제를 적용한다. 한국 기업의 대체 공급 기회가 실제 판매로 이어질지는 불확실하다.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>현대차 수소사업, 트럭에서 생산·충전으로</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-02-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-02-2.html</guid>
+      <category>산업전략</category>
+      <description>현대차그룹이 해외 수소 상용차 운행을 연료전지 현지 생산과 수소 공급 사업으로 연결하고 있다. 운행 실적이 대규모 보급의 경제성으로 이어질지는 남은 변수다.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>카라벨 구리광산 개발비 66% 늘었다</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-01-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌분석</category>
       <description>FT·NYT가 엔비디아 칩 밀수 경로와 중국 산업스파이 활동을 추적 보도했다. 수출통제의 실효성 논란이 커지면서 조달 담당자는 거래 상대방의 최종 사용처 확인 의무가 강화될 가능성을 염두에 둘 필요가 있다.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>SiC·GaN 에피 장비, 국산이 글로벌 3강 진입</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-22-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-22-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>국내 장비업체 테스가 SiC·GaN 에피 장비 분야에서 글로벌 3위권에 진입했다. 12인치 전환 대응 여부가 향후 소부장 조달 구조를 바꿀 수 있는 변수로 부상했다.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 조달 범위, 칩에서 전력·소재로 넓어진다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-22-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-22-1.html</guid>
-      <category>산업전략</category>
-      <description>AI 투자 수요가 반도체 칩을 넘어 전력 설비·에너지·소재 공급망으로 확산되고 있다. 삼성이 데이터센터 사업으로 영역을 확장하는 움직임도 이 흐름과 맞닿아 있다.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 공급망 동맹 9개국 체제, 조달 경계가 달라진다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-22-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-22-2.html</guid>
-      <category>글로벌분석</category>
-      <description>한국을 포함한 9개국이 AI 공급망 동맹을 구성했다는 보도가 나왔다. 동맹 범위 밖 공급처와의 거래에 새로운 검토 기준이 생길 수 있다.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
