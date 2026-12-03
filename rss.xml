@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:19:48 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:18:31 +0900</lastBuildDate>
+    <item>
+      <title>중국 광물 통제, 일본 부품 거쳐 한국 장비로</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>중국의 대일 광물 통제가 일본산 부품을 사용하는 국내 반도체 장비 생산에 영향을 주고 있다. 대체 소재도 공급 제약을 받아 납기 정상화 시점은 불분명하다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AIDC 기술개발 예산 감액, 사업 준비가 변수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-1.html</guid>
+      <category>산업전략</category>
+      <description>2027년 AIDC 핵심 기술개발 예산이 정부안보다 32.2% 줄었다. 사업 준비와 집행 일정이 감액 쟁점이었으며, 국산 기술 확보 성과는 아직 확인되지 않았다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AWS 데이터센터 순차 가동, 공급 시점 앞당긴다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-2.html</guid>
+      <category>산업전략</category>
+      <description>AWS가 데이터센터를 나눠 가동하는 방식으로 컴퓨팅 공급 개시 기간을 약 30개월에서 12개월로 줄였다고 밝혔다. 전체 완공 기간과 비용 절감 규모는 제시되지 않았다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>에너지퓨얼스 희토류, 시험생산과 자석 검증</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-03-0.html</link>
@@ -222,30 +246,6 @@
       <category>공급망전쟁</category>
       <description>올해 은 시장은 6년 연속 공급부족이 예상되지만 광산 생산량은 거의 늘지 않을 전망이다. 태양광의 은 사용 절감과 재활용 증가로 내년에는 공급초과로 돌아설 가능성도 제기된다.</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한·캐나다 핵심광물 협력, 실행 범위는</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-24-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-24-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>아시아태평양재단이 지난 19일 캐나다·한국의 핵심광물 공급망 협력을 다뤘다. 제공된 자료만으로는 대상 광물과 계약 여부가 확인되지 않는다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>동운아나텍, 로봇 모션제어 시장 진출</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-24-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-24-1.html</guid>
-      <category>산업전략</category>
-      <description>지난 20일 피델리티에 게시된 자료가 동운아나텍의 로봇 모션제어 시장 진출을 전했다. 제품 사양과 고객사, 매출 발생 여부는 확인되지 않는다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>전남광주 국산 AI 반도체 상용화 지원</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-24-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-24-2.html</guid>
-      <category>산업전략</category>
-      <description>지난 20일 MTN은 전남광주와 AI전략위의 국산 AI 반도체 상용화 지원 소식을 전했다. 지원 규모와 대상 제품, 적용 일정은 확인되지 않는다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
