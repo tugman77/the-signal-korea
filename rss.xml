@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:19:06 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:23:51 +0900</lastBuildDate>
+    <item>
+      <title>탄브리즈 희토류 시험설비, 완공 다음은 시운전</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>크리티컬메탈스가 그린란드 탄브리즈 희토류 사업의 파일럿 설비 설치를 마쳤다. 시험 처리는 정부 승인과 시운전 요건 충족을 거쳐야 한다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI 메모리 집중, 구형 제품서 커지는 중국</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-1.html</guid>
+      <category>기술패권</category>
+      <description>한국 메모리 기업이 AI용 제품에 생산능력을 집중하는 사이 중국 업체가 기존 제품 시장을 넓히고 있다. 이 기반이 고부가 제품 경쟁력으로 이어질지는 아직 불확실하다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>조선 수주 감소 전망, 실적은 왜 엇갈리나</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-2.html</guid>
+      <category>글로벌분석</category>
+      <description>수출입은행은 내년 국내 조선 수주량이 17.2% 줄어도 실적 개선은 이어질 것으로 전망했다. 고가 선박 인도가 버팀목이지만 신규 발주와 중국의 추격은 변수다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미국 방산 광물 규제, 대체 공급의 시차</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-05-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>배터리 장비기업 33곳 중 19곳의 3분기 매출이 전년보다 늘었다. 흑자 기업은 15곳에 그쳐 업계 전반의 수익성 회복으로 판단하기는 이르다.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>황 부족에 막힌 인도네시아 니켈 증설</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-26-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-26-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>황 공급 차질이 인도네시아의 배터리용 니켈 증설 계획을 압박하고 있다. 다만 원료 부족이 고순도 니켈 시장의 공급과잉 해소로 이어질지는 불확실하다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>샤힌 준공, 석유화학 감축과 증설의 교차</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-26-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-26-1.html</guid>
-      <category>산업전략</category>
-      <description>에쓰오일이 9조2580억원을 투입한 샤힌 프로젝트를 준공했다. 화학사업 확대 기반을 갖췄지만 국내 설비 감축과 맞물린 수급 효과는 가동 이후 확인될 전망이다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>기판 장비 30개월 대기, 증설의 병목</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-26-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-26-2.html</guid>
-      <category>공급망전쟁</category>
-      <description>일부 FC-BGA 제조 장비의 납기가 약 6개월에서 30개월로 늘었다. 장비용 부품 부족까지 겹쳤지만 개별 기판사의 증설 지연 규모는 확인되지 않았다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
