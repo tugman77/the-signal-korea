@@ -24,6 +24,7 @@ import 이미지필터    # 이미지 키워드 오매칭(예: wafer → 과자)
 import 이미지소스    # 외부 이미지 소스 API (Unsplash/Pexels/Pixabay)
 import 이미지풀      # 카테고리별 큐레이션 풀 (로컬 self-host + Unsplash hotlink)
 import 이미지생성    # AI 설명 도식 + 스톡 사진 적합성 판정 (ChatGPT/Codex 구독, 로컬 전용) — 기사검수.py와 공용
+import 공용사진    # 공용 이미지검색 연결 (2026-12-05) — 대표 사진 찾기·판정·출처 캡션
 import 최신필터    # 7일 넘은 수집 기사 제외 (2026-10-26)
 import 원문수집    # 요약뿐 아니라 원문의 배경·세부 수치·후속 일정까지 집필에 전달
 import feedparser
@@ -1174,11 +1175,20 @@ def _download_single_image(keyword: str, img_path: str, category: str, seed_str:
     seed = hashlib.md5(keyword.encode()).hexdigest()[:8]
 
     # 소스 목록은 이미지소스.py가 키 등록 상태를 보고 결정한다
-    order: list[str] = list(이미지소스.available_sources())
+    # 2026-12-05 공용 이미지검색 — 공용 도구(검색라인·판정 2회 YES)가 먼저 찾는다.
+    # 큐레이션 풀·picsum(검사 안 된 사진)은 쓰지 않는다(대표님 결정: 맞는 사진이 없으면 사진 없이 발행).
+    shared = 공용사진.find(title or keyword, keyword, img_path)
+    if shared is not None and shared.get("ok"):
+        h = hashlib.md5(shared["bytes"]).hexdigest()
+        _run_hashes.add(h)
+        _downloaded_hashes.add(h)
+        (AI_IMAGE_PATHS.add if shared.get("ai") else AI_IMAGE_PATHS.discard)(img_path)
+        print(f"   → 이미지 저장: {img_path} (공용 이미지검색)")
+        return True
+    # 공용 검색이 있으면 스톡 재검색 없이 AI 도식만, 없으면(맥 밖) 예전 스톡 검색 + 판정
+    order: list[str] = [] if shared is not None else list(이미지소스.available_sources())
     if 이미지생성.enabled():
-        order.append("ai")   # 스톡 검색 실패·사진 불일치 시 풀·picsum(무관 사진)보다 먼저
-    order += ["unsplash_pool"] * max(이미지풀.size(category), 8)
-    order.append("picsum")
+        order.append("ai")   # 맞는 사진이 없을 때 AI 설명 도식(로컬 맥 전용)
 
     pool_try = 0
     unsplash_candidates: list[str] = []  # count=10 후보 캐시
@@ -1234,11 +1244,16 @@ def _download_single_image(keyword: str, img_path: str, category: str, seed_str:
                     continue
                 content = resp.content
                 # 스톡 사진이 기사와 맞는지 ChatGPT가 본다. 안 맞으면 버리고 AI 도식으로.
-                if (source == "unsplash_api" or source in 이미지소스.FETCHERS) and 이미지생성.vision_enabled() \
-                        and 이미지생성.photo_fits(content, title or keyword, keyword) is False:
-                    print(f"      → 사진이 기사와 맞지 않음 [{source}] → AI 도식으로 대체")
-                    skip_stock = True
-                    continue
+                if (source == "unsplash_api" or source in 이미지소스.FETCHERS):
+                    # 2026-12-05: 판정을 못 한 사진도 쓰지 않는다(예전엔 판정 불가면 그대로 썼다)
+                    fits = 이미지생성.photo_fits(content, title or keyword, keyword) if 이미지생성.vision_enabled() else None
+                    if fits is not True:
+                        if fits is False:
+                            print(f"      → 사진이 기사와 맞지 않음 [{source}] → AI 도식으로 대체")
+                            skip_stock = True
+                        else:
+                            print(f"   → 사진 판정 불가 [{source}] — 쓰지 않음")
+                        continue
 
             # 외부 소스는 과거 날짜까지, 큐레이션 풀은 이번 실행만 대조 — 위 주석 참조
             img_hash = hashlib.md5(content).hexdigest()

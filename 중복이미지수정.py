@@ -12,6 +12,11 @@
 API 키 불필요 (Unsplash 이미지 CDN 직접 URL 사용).
 """
 from __future__ import annotations
+import sys as _sys
+if __name__ == "__main__":
+    # 2026-12-05: 큐레이션 풀·picsum(검사 안 된 사진)으로 채우는 도구라 쓰지 않는다. 중복 사진은 기사검수.py(공용 이미지검색)로 교체한다.
+    _sys.exit("중복이미지수정.py는 중지됨 — 검사 안 된 사진(풀·picsum)을 쓰기 때문. 기사검수.py로 교체하세요.")
+
 import json, os, hashlib, urllib.request, time
 
 SCRIPT_DIR  = os.path.dirname(os.path.abspath(__file__))
