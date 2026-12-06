@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:23:51 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:30:57 +0900</lastBuildDate>
+    <item>
+      <title>유럽 배터리 원산지 규정, 엇갈린 이해</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>유럽 자동차업계와 배터리업계가 2027년 배터리 원산지 규정 적용을 두고 맞섰다. 추가 유예 여부와 현지 생산능력의 실제 활용은 불확실하다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>범용 D램 기판값 인상, 물량 확보가 변수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>삼성전자가 DDR5 패키지 기판 가격을 추가 인상하기로 했고 SK하이닉스도 협의 중이다. 가격 상승이 공급 확대와 장기 수익성으로 이어질지는 미정이다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>빛그린 청정대기 거점, 반도체로 재편</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-2.html</guid>
+      <category>산업전략</category>
+      <description>4년 넘게 멈췄던 빛그린산단 청정대기 사업이 반도체 환경기술 거점으로 재편된다. 재기획 예산이 반영됐지만 시설 완공과 현장 적용 성과는 남아 있다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>탄브리즈 희토류 시험설비, 완공 다음은 시운전</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-06-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>국내 디스플레이 장비기업 26곳 중 19곳의 3분기 매출이 전년보다 늘었다. 중국 OLED 투자 물량이 반영되고 있지만 기업별 납품 시점과 사업 구성에 따라 실적 흐름은 달랐다.</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>독일로 향한 폐자석 회수, 희토류 공급의 다음 단계</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-27-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-27-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>사이클릭머티리얼스가 유럽 첫 자석 회수시설 부지로 독일을 선정했다. 2028년 가동을 목표로 하지만 희토류 산화물 공급에는 후속 정제 과정이 남아 있다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>국산 소부장, 개발 다음 문턱은 양산 검증</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-27-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-27-1.html</guid>
-      <category>산업전략</category>
-      <description>정부 자문단이 민관 실증팹을 제안하고 용인시도 양산 연계 미니팹 계획을 밝혔다. 실제 검증 기회와 납품으로 이어질 운영 조건은 아직 구체화되지 않았다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>배터리 장비 매출 회복, 이익은 기업마다 갈렸다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-27-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-27-2.html</guid>
-      <category>산업전략</category>
-      <description>배터리 장비기업 33곳 중 19곳의 3분기 매출이 전년보다 늘었다. 흑자 기업은 15곳에 그쳐 업계 전반의 수익성 회복으로 판단하기는 이르다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
