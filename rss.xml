@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:30:57 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:26:46 +0900</lastBuildDate>
+    <item>
+      <title>미쓰비시전기, 중국 95% 의존 끊고 호주·재활용으로 돌렸다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>일본 미쓰비시전기가 중국에 90~95% 의존하던 희토류 조달을 호주 라이너스와 도시광산 병행 체계로 전환했다. 가격이 내려가도 새 공급처를 유지하겠다는 방침이지만, 저가 광물이 대량 유입될 경우 경쟁사 대비 원가 격차가 벌어질 위험은 남아 있다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>LG에너지솔루션 15개 공장 하루 멈춘 사이버 공격이 남긴 질문</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-1.html</guid>
+      <category>기술패권</category>
+      <description>LG에너지솔루션이 12월 6일 사이버 공격 징후를 감지한 뒤 전 세계 15개 공장의 가동을 하루 이상 멈췄다. 생산 설비 자체가 공격받지 않았어도 IT 시스템 차단만으로 공장이 멈출 수 있다는 점이 확인됐으며, 사고 경위와 최종 피해 규모는 아직 조사 중이다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>구리값 15% 급락에도 대형 광산기업들이 증설을 멈추지 않는 이유</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-2.html</guid>
+      <category>글로벌분석</category>
+      <description>글로벌 채굴 대기업 상위 50개사의 시가총액이 8월 말 이후 3개월간 약 6170억 달러 감소했고, 구리 가격은 11월에만 15.6% 하락했다. 그러나 BHP와 글렌코어는 같은 기간 대형 증설을 승인하거나 100만 톤 초과 생산 목표를 유지했으며, 미국 자본이 콩고민주공화국 핵심 광산 지분 인수를 추진하는 등 공급망 재편 경쟁은 가격 하락과 무관하게 진행되고 있다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>유럽 배터리 원산지 규정, 엇갈린 이해</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-07-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>GS가 지난 28일 동해에서 1.2GW AI 데이터센터 건설을 시작했다. 단계별 준공 계획은 나왔지만 시설 투자와 장비 도입을 포함한 최종 사업 규모는 유동적이다.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>아프리카 광물 금융, 현지 가공에 무게</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-28-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-28-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>유럽투자은행과 남아공 산업개발공사가 아프리카 핵심광물에 최대 3억 유로를 공동 공급한다. 현지 가공과 유럽 공급망을 연결하는 구상이지만 개별 지원 사업은 공개되지 않았다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>세방 ESS 모듈 양산, 매출과 비용의 시차</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-28-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-28-1.html</guid>
-      <category>산업전략</category>
-      <description>세방리튬배터리가 미국 ESS 모듈 공장의 2개 라인을 가동했고 연말까지 3개 라인 운영을 추진한다. 수주를 생산으로 옮기고 있지만 초기 비용을 넘어설 수익성은 아직 확인되지 않았다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>중국 OLED 투자, 장비 실적 반영 확대</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-28-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-28-2.html</guid>
-      <category>산업전략</category>
-      <description>국내 디스플레이 장비기업 26곳 중 19곳의 3분기 매출이 전년보다 늘었다. 중국 OLED 투자 물량이 반영되고 있지만 기업별 납품 시점과 사업 구성에 따라 실적 흐름은 달랐다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
