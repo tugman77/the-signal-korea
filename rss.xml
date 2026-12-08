@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:26:46 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:25:04 +0900</lastBuildDate>
+    <item>
+      <title>중국 갈륨 미국행 허가, 공급 정상화는 미정</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-09-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-09-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>중국이 1톤 미만 갈륨의 미국행 수출을 허가했다고 로이터가 보도했다. 수출 관리제도는 유지되며 후속 승인과 실제 공급 시점은 공개되지 않았다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 낸드 설계 허가제, 특허 협력의 변수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-09-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-09-1.html</guid>
+      <category>기술패권</category>
+      <description>중국이 3D 낸드 설계 기술을 수출 허가 대상으로 넣는 초안을 공개했다. 한국 기업의 특허 협상 여부와 최종 적용 범위는 공식 확인되지 않았다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>케이티이 미국 생산 추진, 배전반의 확장</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-09-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-09-2.html</guid>
+      <category>산업전략</category>
+      <description>케이티이가 공모자금 100억원을 미국 배전반 생산기반 확보에 투입할 계획이다. 선박과 데이터센터를 겨냥하지만 입지와 투자 방식은 아직 검토 중이다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미쓰비시전기, 중국 95% 의존 끊고 호주·재활용으로 돌렸다</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-08-0.html</link>
@@ -222,30 +246,6 @@
       <category>기술패권</category>
       <description>EU가 AI·양자·반도체 기업에 지분을 투자하는 500억유로 규모의 펀드 조성 계획을 공개했다. 목표 금액의 확보와 실제 집행은 예산·입법 절차에 달려 있다.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>브라질 구리광산 중단, 복구 승인이 변수</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-29-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-29-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>에로코퍼가 집중호우 이후 브라질 투쿠망 광산의 채굴과 처리를 멈췄다. 생산 재개 시점과 연간 생산계획 조정 여부는 아직 제시되지 않았다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>메모리 호황 속 미국 투자 압박의 비용</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-29-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-29-1.html</guid>
-      <category>산업전략</category>
-      <description>미국 USTR이 한국의 반도체 지원정책을 문제 삼으면서 메모리 기업의 투자 부담이 커졌다. 관세의 최종 적용과 내년 수요 흐름은 아직 불확실하다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>GS 동해 데이터센터 착공, 가동까지의 조건</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-29-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-29-2.html</guid>
-      <category>산업전략</category>
-      <description>GS가 지난 28일 동해에서 1.2GW AI 데이터센터 건설을 시작했다. 단계별 준공 계획은 나왔지만 시설 투자와 장비 도입을 포함한 최종 사업 규모는 유동적이다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
