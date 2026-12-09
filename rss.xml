@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:25:04 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:21:22 +0900</lastBuildDate>
+    <item>
+      <title>칠레, 구리 정련 투자로 수출구조 바꾸나</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-10-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-10-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>칠레가 중국 민메탈스에 광물 정련시설과 연구거점 투자를 제안했다. 협력 의향은 나왔지만 투자액과 생산능력, 건설 일정은 정해지지 않았다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>삼성 냉각기업 인수, AI 설비 경쟁 넓힌다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-10-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-10-1.html</guid>
+      <category>산업전략</category>
+      <description>삼성전자가 미국 냉각·공조기업 모덱서스 인수 계약을 승인했다. LG전자도 공급과 생산 확대에 나섰지만 수주가 실적으로 전환되는 과정은 남아 있다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>블랙웰 제한 법안, 원격 연산까지 겨눈다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-10-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-10-2.html</guid>
+      <category>기술패권</category>
+      <description>미국 하원 지도부가 블랙웰의 대중국 수출과 해외 원격 연산 이용을 제한하는 법안을 공개했다. 최소 18개월 판매 제한은 아직 확정된 규제가 아니다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>중국 갈륨 미국행 허가, 공급 정상화는 미정</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-09-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>SK온이 폭스바겐 배터리 추가 물량을 확보했다는 보도가 나왔다. 유럽 공장의 생산 확대와 별개로 향후 각형 배터리 공급 여부는 남은 변수다.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>삼성·SK, 일본 소부장 협력 넓히는 이유</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-30-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-30-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>삼성전자는 일본 패키징 연구거점을, SK하이닉스는 현지 협력사와의 접점을 확대했다. 기술 협력은 구체화하고 있지만 일본 내 추가 생산기지 건설은 확정되지 않았다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>망간 원광 수출금지, 가봉의 합금 전환</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-30-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-30-1.html</guid>
-      <category>공급망전쟁</category>
-      <description>가봉은 2029년부터 망간 원광 수출을 금지하고 현지 합금 생산 확대를 추진한다. 전력과 설비 구축, 유럽의 통상 조건이 사업성의 변수로 남아 있다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU 500억유로 펀드, 연구에서 생산으로</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-11-30-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-11-30-2.html</guid>
-      <category>기술패권</category>
-      <description>EU가 AI·양자·반도체 기업에 지분을 투자하는 500억유로 규모의 펀드 조성 계획을 공개했다. 목표 금액의 확보와 실제 집행은 예산·입법 절차에 달려 있다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
