@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:24:02 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:21:47 +0900</lastBuildDate>
+    <item>
+      <title>브로드컴 유리기판, 토판도 시험생산 준비</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-14-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-14-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>브로드컴과 토판의 합작사 AST가 2027년 유리기판 파일럿 라인을 준비하고 있다. 삼성전기와의 경쟁이 예상되지만 양산 시점과 공급 물량은 확인되지 않았다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>광양 재활용 입주 허용, 광물 회수길 넓힌다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-14-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-14-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>정부가 광양 세풍산단에 배터리 재활용 업종 입주를 허용해 850억원 규모 투자 촉진에 나섰다. 투자 집행과 추가 설비 가동 시점은 제시되지 않았다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 로봇 수출통제, 관절과 소프트웨어까지</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-14-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-14-2.html</guid>
+      <category>기술패권</category>
+      <description>중국이 12월 29일부터 고성능 다리형 로봇과 일부 부품·소프트웨어에 수출 허가제를 적용한다. 휴머노이드 본체는 제외되지만 관련 기술의 영향 범위는 더 넓다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>엔비디아 서버 임대, 수출통제 방식 바꾼다</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-13-0.html</link>
@@ -222,30 +246,6 @@
       <category>공급망전쟁</category>
       <description>일본이 한국산 용융아연도금강판에 최대 38%의 반덤핑 관세를 확정했다. 고부가 판재도 무역 장벽에 들어왔지만 가격 약속 적용 여부에 따라 교역 영향은 달라질 수 있다.</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>중국 광물 통제, 일본 부품 거쳐 한국 장비로</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>중국의 대일 광물 통제가 일본산 부품을 사용하는 국내 반도체 장비 생산에 영향을 주고 있다. 대체 소재도 공급 제약을 받아 납기 정상화 시점은 불분명하다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AIDC 기술개발 예산 감액, 사업 준비가 변수</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-1.html</guid>
-      <category>산업전략</category>
-      <description>2027년 AIDC 핵심 기술개발 예산이 정부안보다 32.2% 줄었다. 사업 준비와 집행 일정이 감액 쟁점이었으며, 국산 기술 확보 성과는 아직 확인되지 않았다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AWS 데이터센터 순차 가동, 공급 시점 앞당긴다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-04-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-04-2.html</guid>
-      <category>산업전략</category>
-      <description>AWS가 데이터센터를 나눠 가동하는 방식으로 컴퓨팅 공급 개시 기간을 약 30개월에서 12개월로 줄였다고 밝혔다. 전체 완공 기간과 비용 절감 규모는 제시되지 않았다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
