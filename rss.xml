@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:21:47 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:25:43 +0900</lastBuildDate>
+    <item>
+      <title>피지티 리튬염 두 배 증설, 계약의 조건</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>피지티가 장기 공급계약을 바탕으로 군산 리튬염 생산능력을 두 배로 늘린다. 계약물량 상단이 실제 출하와 수익으로 이어질지는 남아 있다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>이온주입 장비 국산화, 협력사 연결의 변수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-1.html</guid>
+      <category>기술패권</category>
+      <description>SK하이닉스가 나인벨의 이온주입 장비 성능을 검증하고 있다. 생산성 개선은 설계상 기대치이며 협력사의 중국 사업 연계도 변수다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>마이크론 차량용 LPDDR6, 샘플 다음은</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-2.html</guid>
+      <category>산업전략</category>
+      <description>마이크론이 차량용 LPDDR6 검증 샘플을 먼저 내놓으며 자동차 시장을 겨냥했다. 까다로운 인증을 넘어 양산 공급으로 이어질지는 미정이다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>브로드컴 유리기판, 토판도 시험생산 준비</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-14-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌분석</category>
       <description>수출입은행은 내년 국내 조선 수주량이 17.2% 줄어도 실적 개선은 이어질 것으로 전망했다. 고가 선박 인도가 버팀목이지만 신규 발주와 중국의 추격은 변수다.</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 방산 광물 규제, 대체 공급의 시차</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-05-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-05-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>미국이 방산용 핵심광물의 중국산 사용 제한을 제3국 가공품까지 확대한다. 비중국 공급망 투자가 진행되지만 소재 검증과 생산 확대가 규제 일정을 따라갈지는 불확실하다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>바이오 생산 확대, 원부자재 경쟁은 별개</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-05-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-05-1.html</guid>
-      <category>산업전략</category>
-      <description>국내 바이오 생산시설이 늘어나는 가운데 글로벌 원부자재 기업들도 한국 생산 기반을 확대하고 있다. 수요 증가가 국내 소재기업의 납품 확대로 이어질지는 검증 실적에 달려 있다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>일본 도금강판 관세, 좁아진 철강 수출길</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-05-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-05-2.html</guid>
-      <category>공급망전쟁</category>
-      <description>일본이 한국산 용융아연도금강판에 최대 38%의 반덤핑 관세를 확정했다. 고부가 판재도 무역 장벽에 들어왔지만 가격 약속 적용 여부에 따라 교역 영향은 달라질 수 있다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
