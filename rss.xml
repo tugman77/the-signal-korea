@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:25:43 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:22:43 +0900</lastBuildDate>
+    <item>
+      <title>텅코 재활용시설 확장, 텅스텐 원료까지 바꾼다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>미국 텅코가 3300만달러 이상을 투입하는 텅스텐 회수·정제 확장 사업의 새 시설을 열었다. 방산 원산지 제한에 대응하는 투자지만 생산능력 수치는 공개되지 않았다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>LG이노텍 기판 3조 투자, 장기계약은 협의 중</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-1.html</guid>
+      <category>산업전략</category>
+      <description>LG이노텍이 국내외 반도체 기판 생산 확대와 설비 고도화에 3조원을 투자한다. AI 서버용 장기공급계약과 고객 선급금 활용은 아직 협의 단계다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>하이닉스 메모리 플랫폼, 셀은 공통·회로는 맞춤</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-2.html</guid>
+      <category>기술패권</category>
+      <description>SK하이닉스가 저장 셀을 공통으로 활용하고 주변회로를 용도별로 설계하는 AI 메모리 플랫폼을 제안했다. 개발 방향은 제시됐지만 구체적인 제품 출시 일정은 확인되지 않았다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>피지티 리튬염 두 배 증설, 계약의 조건</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-15-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>4년 넘게 멈췄던 빛그린산단 청정대기 사업이 반도체 환경기술 거점으로 재편된다. 재기획 예산이 반영됐지만 시설 완공과 현장 적용 성과는 남아 있다.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>탄브리즈 희토류 시험설비, 완공 다음은 시운전</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>크리티컬메탈스가 그린란드 탄브리즈 희토류 사업의 파일럿 설비 설치를 마쳤다. 시험 처리는 정부 승인과 시운전 요건 충족을 거쳐야 한다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 메모리 집중, 구형 제품서 커지는 중국</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-1.html</guid>
-      <category>기술패권</category>
-      <description>한국 메모리 기업이 AI용 제품에 생산능력을 집중하는 사이 중국 업체가 기존 제품 시장을 넓히고 있다. 이 기반이 고부가 제품 경쟁력으로 이어질지는 아직 불확실하다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>조선 수주 감소 전망, 실적은 왜 엇갈리나</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-06-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-06-2.html</guid>
-      <category>글로벌분석</category>
-      <description>수출입은행은 내년 국내 조선 수주량이 17.2% 줄어도 실적 개선은 이어질 것으로 전망했다. 고가 선박 인도가 버팀목이지만 신규 발주와 중국의 추격은 변수다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
