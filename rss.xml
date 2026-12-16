@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:22:43 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:26:26 +0900</lastBuildDate>
+    <item>
+      <title>G20 미중 만찬, 반도체 협력 신호와 휴전 셈법</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-0.html</guid>
+      <category>기술패권</category>
+      <description>트럼프 대통령과 시진핑 주석이 12월 15일 마이애미 G20 계기 만찬에서 AI 반도체 협력을 논의했다. 중국 외교부는 협력 합의를 발표했으나 미국 측 공식 입장은 나오지 않았고, 1월 10일 무역휴전 만료를 앞두고 구체적 합의는 확인되지 않았다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>미 국방부가 석탄으로 흑연 만드는 스타트업에 베팅한 이유</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>미국 소재 스타트업 테리온이 석탄에서 합성흑연을 생산하는 기술 상용화를 위해 미 국방부(전쟁부) 지원 1,650만 달러와 민간 투자 1,325만 달러를 확보했다. 2028년 연간 3,000톤 초기 상용 플랜트를 목표로 하지만, 중국이 장악한 흑연 공급망을 대체하기까지는 단계적 검증이 남아 있다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>입체 D램 2030년 경쟁, 세 회사의 서로 다른 길</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-2.html</guid>
+      <category>산업전략</category>
+      <description>삼성전자·SK하이닉스·마이크론이 평면 D램의 물리적 한계를 돌파할 입체(3D) D램 상용화 로드맵을 구체화하고 있다. 2028년 중간 단계, 2030~2031년 본격 양산이 목표이지만 초정밀 식각·신소재 공급망 확보가 상용화 시점을 결정하는 변수로 꼽힌다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>텅코 재활용시설 확장, 텅스텐 원료까지 바꾼다</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-16-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌분석</category>
       <description>글로벌 채굴 대기업 상위 50개사의 시가총액이 8월 말 이후 3개월간 약 6170억 달러 감소했고, 구리 가격은 11월에만 15.6% 하락했다. 그러나 BHP와 글렌코어는 같은 기간 대형 증설을 승인하거나 100만 톤 초과 생산 목표를 유지했으며, 미국 자본이 콩고민주공화국 핵심 광산 지분 인수를 추진하는 등 공급망 재편 경쟁은 가격 하락과 무관하게 진행되고 있다.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>유럽 배터리 원산지 규정, 엇갈린 이해</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>유럽 자동차업계와 배터리업계가 2027년 배터리 원산지 규정 적용을 두고 맞섰다. 추가 유예 여부와 현지 생산능력의 실제 활용은 불확실하다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>범용 D램 기판값 인상, 물량 확보가 변수</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-1.html</guid>
-      <category>공급망전쟁</category>
-      <description>삼성전자가 DDR5 패키지 기판 가격을 추가 인상하기로 했고 SK하이닉스도 협의 중이다. 가격 상승이 공급 확대와 장기 수익성으로 이어질지는 미정이다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>빛그린 청정대기 거점, 반도체로 재편</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-07-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-07-2.html</guid>
-      <category>산업전략</category>
-      <description>4년 넘게 멈췄던 빛그린산단 청정대기 사업이 반도체 환경기술 거점으로 재편된다. 재기획 예산이 반영됐지만 시설 완공과 현장 적용 성과는 남아 있다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
