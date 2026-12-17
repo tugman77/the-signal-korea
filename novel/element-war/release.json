@@ -92,6 +92,10 @@
     {
       "number": 23,
       "sha256": "50bc1bd4a29043466c703b411f1ee3679a4f048ac07e431480722629dddd66e4"
+    },
+    {
+      "number": 24,
+      "sha256": "5b178add179110f5ab0cc18d3174e7573ed139d0e09a847145e9fdb8f33984ec"
     }
   ]
 }
