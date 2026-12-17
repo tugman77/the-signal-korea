@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:26:26 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:21:55 +0900</lastBuildDate>
+    <item>
+      <title>미중 무역휴전 D-23, 희토류·조선 제재 복원 시나리오</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-18-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-18-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>미중 무역휴전이 2027년 1월 10일 만료되며 조선·해운 항만 수수료 부과와 희토류 수출통제가 복원될 수 있다. 중국 상무부가 연장 방침을 밝혔으나 연장 기간은 공개되지 않았고, 갈륨·게르마늄 등 일부 광물의 유예는 1월 27일까지 별도로 설정돼 있다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>애플·마이크론 미국 메모리 동맹, K메모리 가격 협상 변수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-18-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-18-1.html</guid>
+      <category>기술패권</category>
+      <description>애플과 마이크론이 85억 달러를 투자해 2028년부터 버지니아주에서 LPDDR5X를 생산하기로 했다. 현재 적용 기술은 최첨단보다 두 세대 뒤지며, 협력이 시스템용 메모리로 확대될 경우 삼성전자·SK하이닉스의 가격 협상력에 영향을 줄 수 있지만 그 범위는 아직 확인되지 않았다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>전력기기 빅3 수주잔고 44조 돌파, AI 인프라가 실적 구조를 바꿨다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-18-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-18-2.html</guid>
+      <category>산업전략</category>
+      <description>효성중공업·HD현대일렉트릭·LS일렉트릭의 수주잔고 합계가 2026년 9월 말 기준 44조1318억원으로, 연초 대비 48.2% 늘었다. AI 데이터센터와 전력망 투자 확대가 대형 변압기·전선 전반으로 수혜를 확산시켰으며, 대규모 수주가 매출로 인식되는 시점이 실적의 다음 분기점이 될 전망이다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>G20 미중 만찬, 반도체 협력 신호와 휴전 셈법</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-17-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>케이티이가 공모자금 100억원을 미국 배전반 생산기반 확보에 투입할 계획이다. 선박과 데이터센터를 겨냥하지만 입지와 투자 방식은 아직 검토 중이다.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미쓰비시전기, 중국 95% 의존 끊고 호주·재활용으로 돌렸다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>일본 미쓰비시전기가 중국에 90~95% 의존하던 희토류 조달을 호주 라이너스와 도시광산 병행 체계로 전환했다. 가격이 내려가도 새 공급처를 유지하겠다는 방침이지만, 저가 광물이 대량 유입될 경우 경쟁사 대비 원가 격차가 벌어질 위험은 남아 있다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>LG에너지솔루션 15개 공장 하루 멈춘 사이버 공격이 남긴 질문</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-1.html</guid>
-      <category>기술패권</category>
-      <description>LG에너지솔루션이 12월 6일 사이버 공격 징후를 감지한 뒤 전 세계 15개 공장의 가동을 하루 이상 멈췄다. 생산 설비 자체가 공격받지 않았어도 IT 시스템 차단만으로 공장이 멈출 수 있다는 점이 확인됐으며, 사고 경위와 최종 피해 규모는 아직 조사 중이다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>구리값 15% 급락에도 대형 광산기업들이 증설을 멈추지 않는 이유</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-08-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-08-2.html</guid>
-      <category>글로벌분석</category>
-      <description>글로벌 채굴 대기업 상위 50개사의 시가총액이 8월 말 이후 3개월간 약 6170억 달러 감소했고, 구리 가격은 11월에만 15.6% 하락했다. 그러나 BHP와 글렌코어는 같은 기간 대형 증설을 승인하거나 100만 톤 초과 생산 목표를 유지했으며, 미국 자본이 콩고민주공화국 핵심 광산 지분 인수를 추진하는 등 공급망 재편 경쟁은 가격 하락과 무관하게 진행되고 있다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
