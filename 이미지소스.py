@@ -125,6 +125,42 @@ def fetch_pixabay(keyword: str) -> str | None:
     return None
 
 
+def fetch_dalle(keyword: str, size: str = "1792x1024") -> bytes | None:
+    """DALL-E 3로 AI 이미지 생성. URL이 아닌 bytes를 직접 반환한다.
+
+    모든 스톡 소스(Unsplash·Pexels·Pixabay)와 큐레이션 풀이 소진됐을 때만
+    호출되는 최종 폴백이다. picsum(내용 무관 랜덤)을 대체한다.
+    """
+    import base64
+    api_key = _key("OPENAI_API_KEY")
+    if not api_key:
+        return None
+    try:
+        resp = requests.post(
+            "https://api.openai.com/v1/images/generations",
+            headers={"Authorization": f"Bearer {api_key}",
+                     "Content-Type": "application/json"},
+            json={
+                "model": "dall-e-3",
+                "prompt": (
+                    f"Professional editorial photo for a news article about: {keyword}. "
+                    "Realistic, high-quality photojournalism style. No text or watermarks."
+                ),
+                "n": 1,
+                "size": size,
+                "response_format": "b64_json",
+            },
+            timeout=60,
+        )
+        if resp.status_code == 200:
+            b64 = resp.json()["data"][0]["b64_json"]
+            return base64.b64decode(b64)
+        print(f"   -> DALL-E 3 HTTP {resp.status_code}")
+    except Exception as e:
+        print(f"   -> DALL-E 3 오류: {e}")
+    return None
+
+
 FETCHERS = {
     "unsplash_api": fetch_unsplash,
     "pexels":       fetch_pexels,
@@ -142,11 +178,12 @@ def fetch(source: str, keyword: str) -> str | None:
 if __name__ == "__main__":
     keyword = os.environ.get("TEST_KEYWORD", "OLED display material manufacturing")
     print("── 키 등록 상태 ──")
-    for name in ("UNSPLASH_ACCESS_KEY", "PEXELS_API_KEY", "PIXABAY_API_KEY"):
+    for name in ("UNSPLASH_ACCESS_KEY", "PEXELS_API_KEY", "PIXABAY_API_KEY", "OPENAI_API_KEY"):
         print(f"  {name:22} {'✅ 있음' if _key(name) else '❌ 없음'}")
 
     srcs = available_sources()
     print(f"\n── 사용 가능한 외부 소스: {srcs or '없음 — 큐레이션 풀만 쓰게 된다'} ──")
+    print(f"   DALL-E 3 폴백: {'✅ 활성' if _key('OPENAI_API_KEY') else '❌ 비활성 (OPENAI_API_KEY 필요)'}")
     print(f"   테스트 키워드: {keyword!r}")
     for s in srcs:
         url = fetch(s, keyword)

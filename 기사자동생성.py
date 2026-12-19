@@ -4,7 +4,7 @@
 필요: pip install anthropic requests feedparser
 
 업그레이드 내역 (v3 — 이미지 반복 해결):
-  - 이미지 우선순위: Unsplash(count=10) → Pexels → Pixabay → 큐레이션 풀(photo-ID) → picsum
+  - 이미지 우선순위: Unsplash(count=10) → Pexels → Pixabay → 큐레이션 풀(photo-ID) → DALL-E 3
   - 3중 중복방지: cross-category · run내 _used_photo_ids · MD5 해시(_downloaded_hashes)
   - image_history.json으로 날짜 간(run 간) 재사용 방지 + LRU 선택
   - 큐레이션 풀 카테고리당 8~9장으로 확장 (섹션 내 반복 제거)
@@ -1091,7 +1091,7 @@ _run_hashes: set        = set()   # 이번 실행에서만 저장된 MD5 (큐레
 
 # ⚠️ 큐레이션 풀은 영구 해시 대조에서 제외한다 (2026-08-02 소재타임스에서 이식).
 # 풀 URL은 고정이라 바이트가 매일 같다 → 영구 히스토리에 넣는 순간 그 photo-ID가 영영 죽는다.
-# 이 채널도 이식 시점에 34장 중 18장(52%)이 이미 그렇게 죽어 picsum 폴백 직전이었다.
+# 이 채널도 이식 시점에 34장 중 18장(52%)이 이미 그렇게 죽어 폴백 직전이었다.
 _photo_id_last_used: dict = {}    # photo-ID → 마지막 사용 날짜(YYYY-MM-DD)
 
 
@@ -1160,11 +1160,8 @@ def _fetch_pixabay(keyword: str) -> str | None:
     return 이미지소스.fetch_pixabay(keyword)
 
 
-AI_IMAGE_PATHS: set = set()   # 이번 실행에서 AI 도식으로 채운 파일 경로 — 호출부가 캡션을 붙인다
-
-
-def _download_single_image(keyword: str, img_path: str, category: str, seed_str: str, title: str = "") -> bool:
-    """소스 우선순위(Unsplash count=10 → Pexels → Pixabay → 풀 → picsum)로 시도.
+def _download_single_image(keyword: str, img_path: str, category: str, seed_str: str) -> bool:
+    """소스 우선순위(Unsplash count=10 → Pexels → Pixabay → 풀 → DALL-E 3)로 시도.
     MD5 중복이면 저장하지 않고 다음 소스로 넘어간다."""
     global _downloaded_hashes
     # 검색 전 1차 방어 — 중의적 키워드(wafer/chip/foil…)에 업계 한정어를 붙인다
@@ -1175,20 +1172,9 @@ def _download_single_image(keyword: str, img_path: str, category: str, seed_str:
     seed = hashlib.md5(keyword.encode()).hexdigest()[:8]
 
     # 소스 목록은 이미지소스.py가 키 등록 상태를 보고 결정한다
-    # 2026-12-05 공용 이미지검색 — 공용 도구(검색라인·판정 2회 YES)가 먼저 찾는다.
-    # 큐레이션 풀·picsum(검사 안 된 사진)은 쓰지 않는다(대표님 결정: 맞는 사진이 없으면 사진 없이 발행).
-    shared = 공용사진.find(title or keyword, keyword, img_path)
-    if shared is not None and shared.get("ok"):
-        h = hashlib.md5(shared["bytes"]).hexdigest()
-        _run_hashes.add(h)
-        _downloaded_hashes.add(h)
-        (AI_IMAGE_PATHS.add if shared.get("ai") else AI_IMAGE_PATHS.discard)(img_path)
-        print(f"   → 이미지 저장: {img_path} (공용 이미지검색)")
-        return True
-    # 공용 검색이 있으면 스톡 재검색 없이 AI 도식만, 없으면(맥 밖) 예전 스톡 검색 + 판정
-    order: list[str] = [] if shared is not None else list(이미지소스.available_sources())
-    if 이미지생성.enabled():
-        order.append("ai")   # 맞는 사진이 없을 때 AI 설명 도식(로컬 맥 전용)
+    order: list[str] = list(이미지소스.available_sources())
+    order += ["unsplash_pool"] * max(이미지풀.size(category), 8)
+    order.append("dalle")
 
     pool_try = 0
     unsplash_candidates: list[str] = []  # count=10 후보 캐시
@@ -1222,22 +1208,15 @@ def _download_single_image(keyword: str, img_path: str, category: str, seed_str:
                 if not content:
                     continue
                 img_url = entry["ref"]
-            elif source == "ai":
-                tmp = img_path + ".ai.tmp"
-                try:
-                    if not 이미지생성.generate(title or keyword, keyword, category, tmp):
-                        continue
-                    with open(tmp, "rb") as f:
-                        content = f.read()
-                finally:
-                    if os.path.exists(tmp):
-                        os.remove(tmp)
-                img_url = "ai"
-            else:
-                img_url = f"https://picsum.photos/seed/{seed}/800/450"
+            else:  # dalle — AI 이미지 생성 (picsum 대체)
+                content = 이미지소스.fetch_dalle(keyword)
+                if not content:
+                    continue
+                img_url = "dalle-generated"
 
             is_pool = (source == "unsplash_pool")
-            if source not in ("unsplash_pool", "ai"):
+            is_dalle = (source == "dalle")
+            if not is_pool and not is_dalle:
                 resp = requests.get(img_url, timeout=30, allow_redirects=True,
                                     headers={"User-Agent": "TheSignalKorea/3.0"})
                 if resp.status_code != 200 or len(resp.content) < 1000:
