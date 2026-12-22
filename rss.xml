@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:17:14 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:37:12 +0900</lastBuildDate>
+    <item>
+      <title>미의회 반도체 수출통제 3법, 한국 투트랙 종언</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-0.html</guid>
+      <category>기술패권</category>
+      <description>미국 상·하원이 반도체 수출통제 패키지를 만장일치로 통과시키며 삼성전자·SK하이닉스의 미·중 분업 구조가 근본부터 흔들리게 됐다. 트럼프 대통령 서명 여부와 중국의 맞대응 수위가 향후 국면을 가를 변수로 남아 있다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 갈륨 대미 재개, 자체 생산 경쟁 본격화</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>중국이 약 1년 만에 대미 갈륨 수출을 재개했으나 지난 11월 수출량은 505kg으로 미국 연간 수입량의 2% 수준에 그쳤다. 미국·한국·유럽이 자체 생산 체계 구축에 나서고 있으나 대부분 2028년 이후 가동 예정으로 공급 불확실성은 단기간 해소되기 어렵다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>OECD '탈중국 착각'…한국 광물 규제 노출 OECD 2위</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-2.html</guid>
+      <category>글로벌분석</category>
+      <description>OECD가 12월 보고서에서 서방의 공급망 다변화 노력에도 중국의 핵심광물 지배력이 오히려 강화되고 있다고 분석했다. 한국은 핵심광물 수입의 21.6%가 교역 상대국 수출 규제에 노출돼 주요 산업국 가운데 두 번째로 높은 수준으로 나타났다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>캐나다-한국 핵심광물 협력, 中 의존 탈출 실제 조건</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-20-0.html</link>
@@ -160,20 +184,68 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>탄탈럼 납기 26주 고착, AI 팹 증설 발목</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-10-13-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-10-13-1.html</guid>
-      <category>기술패권</category>
-      <description>AI 서버·전장 수요 폭증으로 탄탈럼 커패시터 납기가 26주로 굳어졌다. 단순 수급 문제가 아닌 콩고민주공화국 집중 채굴과 정제 병목이 근본 원인이며, AI 데이터센터 팹 증설 일정에 직접 영향을 미치기 시작했다.</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0900</pubDate>
+      <title>광양 재활용 입주 허용, 광물 회수길 넓힌다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-14-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-14-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>정부가 광양 세풍산단에 배터리 재활용 업종 입주를 허용해 850억원 규모 투자 촉진에 나섰다. 투자 집행과 추가 설비 가동 시점은 제시되지 않았다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>대만·한국, 중동 긴장 속 반도체 공급망 이중 노출</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-10-13-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-10-13-2.html</guid>
-      <category>글로벌분석</category>
-      <description>미-이란 긴장 고조로 대만·한국 반도체 공급망이 호르무즈 해협 의존도와 에너지 가격 변동성이라는 이중 리스크에 노출됐다. 대만은 TSMC 전력 수요의 12%를 LNG에 의존하고, 한국 삼성·SK는 화학 소재의 호르무즈 경유 비중이 35%를 넘는다.</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0900</pubDate>
+      <title>중국 로봇 수출통제, 관절과 소프트웨어까지</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-14-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-14-2.html</guid>
+      <category>기술패권</category>
+      <description>중국이 12월 29일부터 고성능 다리형 로봇과 일부 부품·소프트웨어에 수출 허가제를 적용한다. 휴머노이드 본체는 제외되지만 관련 기술의 영향 범위는 더 넓다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>엔비디아 서버 임대, 수출통제 방식 바꾼다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-13-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-13-0.html</guid>
+      <category>기술패권</category>
+      <description>엔비디아가 지역 클라우드 기업에 서버 소유권을 유지하는 공급 방식을 도입한다고 밝혔다. 사용료와 계약 기간, 구체적인 적용 범위는 공개되지 않았다.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>아르헨티나 광업권 비용, 탐사업체에 무게</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-13-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-13-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>아르헨티나가 2027년 광업권 유지료를 33.1% 올렸다. 대형 개발사와 달리 매출이 없는 탐사업체의 부담이 커지지만 개별 사업에 미칠 영향은 다르다.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>로봇 배터리 자동교체, 연속 가동의 조건</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-13-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-13-2.html</guid>
+      <category>산업전략</category>
+      <description>미 공군의 개발 계약과 국내 실증 등 로봇 배터리 자동교체 사업이 이어지고 있다. 교체 시간 단축이 실제 현장 가동률로 얼마나 이어질지는 추가 검증이 남았다.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>EU 희토류 다변화, 캐나다 광산과 자석 수요 잇는다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-12-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-12-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>캐나다 위치다 희토류 사업이 EU 핵심원자재법의 전략사업으로 선정됐다. 자석 구매 지원 구상도 나왔지만 예산과 실제 공급은 아직 확정되지 않았다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>상동 텅스텐광산, 두 배 증설 위한 전력공사 착수</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-12-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-12-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>알몬티가 상동 텅스텐광산의 2단계 증설을 위한 지하 전력망 공사를 시작했다. 처리능력 확대는 계획 단계이며 완공 목표에도 조건이 붙어 있다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>레이다 부품에서 완제품으로, 콤라스의 한국 생산 구상</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-12-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-12-2.html</guid>
+      <category>산업전략</category>
+      <description>RF모아컴이 콤라스 최대 주주가 되면서 이스라엘 업체와 레이다 개발·생산·수출을 추진한다. 공장 신설과 기술·수출 권한의 구체적 범위는 미정이다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

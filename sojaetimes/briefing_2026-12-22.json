@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-22",
+  "collected_at": "2026-12-22 22:30 KST",
+  "total_count": 69,
+  "topics": {
+    "공급망전쟁": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "[이슈플러스]미·중 '투트랙' 끝났다…韓 반도체 경영 공식 전면 재편",
+        "summary": "미국의 규제에 맞선 중국의 반격까지 겹치며 한국 반도체는 원가 상승과 매출 축소가 동시에 덮치는 이중고에 놓였다. 중국이 갈륨·게르마늄·희토류 등 핵심 광물·원자재 통제로 보복 수위를 높일 경우 국내 기업들의... ",
+        "link": "https://n.news.naver.com/mnews/article/030/0003499790?sid=105",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "“트럼프·시진핑 웃으며 만났는데”…반도체發 무역전쟁 재점화되나 [...",
+        "summary": "반도체 수출을 허용하고 일부 대중 수출 규제를 유예해왔지만 법안이 제정되면 의회의 견제가 한층... 중국은 미국과의 무역 휴전 합의에 따라 지난해 10월 발표한 추가 희토류 수출통제 조치와 갈륨·게르마늄... ",
+        "link": "https://www.ekn.kr/web/view.php?key=20261222020436519",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "[오늘의 차트] &quot;탈중국? 더 공고해진 중국의 핵심광물 지배력&quot;",
+        "summary": "코발트와 망간의 경우 세계 수출의 약 70%가 하나 이상의 수출 규제에 노출된 것으로 조사됐다. 흑연(47%)과 희토류(45%), 주석(41%) 역시 그 비중이 상당했다. 중국은 2023년 갈륨과 게르마늄을 시작으로 흑연과 희토류... ",
+        "link": "https://www.newspim.com/news/view/20261222000517",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "전 세계 99% 쥔 중국이 수출 막으면…美도 韓도 직접 만든다",
+        "summary": "8월 갈륨 등 일부 전략광물에 대한 수출통제를 도입했다. 이후 미국이 첨단 반도체의 대중국 수출규제를... 27일까지였던 갈륨과 게르마늄, 안티모니 등의 수출금지 유예 기간을 내년 1월 27일까지 연장했다. 로이터는... ",
+        "link": "https://n.news.naver.com/mnews/article/123/0002396691?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "美 하원, 대중 AI 반도체 수출 규제 강화 법안 가결-[굿모닝 글로벌 이슈...",
+        "summary": "미국 하원 의회에서 대중 반도체 수출 규제를 강화하는 법안을 가결시켰습니다. 향후 중국 당국에서 어떤... 희토류와 갈륨, 게르마늄, 안티모니 같은 반도체 생산에 필요한 광물의 수출을 제한하거나 까다롭게 만들어... ",
+        "link": "https://n.news.naver.com/mnews/article/215/0001277039?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·...",
+        "summary": "장비 수출 통제까지 강화하도록 요구하면 한국 기업들은 미국산 장비뿐 아니라 ASML의 노광장비와 일본산 소재·부품·장비의 공급 상황까지 고려할 수밖에 없다. 삼성전자와 SK하이닉스가 중국 공장의 생산능력을... ",
+        "link": "https://www.news2day.co.kr/article/20261222500370",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "코스피, 美 반도체 수출통제법 '불확실성 확대'...5200선 붕괴",
+        "summary": "위한 수출통제 강화법안을 가결했다. 시장에서는 중국 생산시설로의 장비 반입과 관련한 규제 불확실성이 커졌다는 점에서 국내 메모리, 소재·부품·장비 등에 미치는 잠재적 파급효과를 주시할 필요가 있다는... ",
+        "link": "https://www.betanews.net/article/view/beta202612220111",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "산업부, 美 반도체 수출통제 강화에 업계와 대응방안 점검",
+        "summary": "매일일보 = 김현우 기자   |  미국 의회가 중국을 겨냥한 반도체 수출통제 강화 법안을 통과시키면서... 기업별 간담회도 열어 미국 수출통제법 발효 시 국내 메모리 및 소재·부품·장비 업계에 미칠 영향을 살피고... ",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2034332",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락",
+        "summary": "[주 원/현대경제연구원 경제연구본부장] &quot;장비나 관련된 소재가 중국으로 들어갈 때는 그 건에 대해서 매번... 당장에 손실은 없고요.&quot; 정부가 업계와 모여 대응 전략을 긴급 논의한 가운데, 대중국 수출 통제 여파로... ",
+        "link": "https://n.news.naver.com/mnews/article/214/0001543810?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "수은, LS전선에 1500억원 지원…희토류 기반 부품 국산화 돕는다",
+        "summary": "희토류는 전기차 구동모터와 로봇, 방산장비 등에 사용되는 핵심 소재로 세계 생산량의 대부분을 중국이 차지하고 있다. 최근 중국이 희토류 수출통제를 강화하면서 원료와 완제품을 수입해야 하는 국내 기업의 조달... ",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156154",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "中, 美 AI칩 통제법 가결에 보복 예고… 韓에 “美 압력 단호히 대응하...",
+        "summary": "블룸버그통신은 “중국은 희토류 광물, 첨단 제조업 및 핵심기술 공급망에서 지배력을 활용해 보복 조치를... 중국은 한국에 대해서도 미국 수출통제법안을 따르지 말라고 주문했다. 관영 글로벌타임스는 “한국 반도체... ",
+        "link": "https://n.news.naver.com/mnews/article/005/0001892839?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "中 AI 옥죄는 美, 반도체 통제 이어 데이터센터 접근 차단 추진",
+        "summary": "중국이 내년 1월 미·중 무역 휴전 만료를 앞두고 희토류 등 핵심 광물 수출통제를 강화하고, 미국 기업에... ASML은 “글로벌 반도체 공급망을 더욱 교란하고 기존 공급 부족을 악화시켜 미국과 유럽, 다른 경제권의 기업과... ",
+        "link": "https://n.news.naver.com/mnews/article/022/0004185091?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "에경연 에너지·자원안보 포럼…“자원 확보 넘어 공급 역량 강화해야”",
+        "summary": "이 연구위원은 영국과 이베리아반도의 대규모 정전 사례를 들며 주변국과 전력망이 연결돼 있지 않은 한국... 다만 전력계통 안정화를 위한 배터리 기반 ESS 확대는 핵심광물 공급망에 대한 의존도를 높일 수 있다. 특히... ",
+        "link": "https://www.metroseoul.co.kr/article/20261222501188",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "[신년 글로벌 인터뷰] 애런 프리드버그 프린스턴대 명예교수가 말하는 ...",
+        "summary": "한국인 대부분은 키신저는 알아도 프리드버그가 누구인지는 모를 듯하다. 그러나 2027년 미국 대중 정책의 핵심에는 반키신저의 선봉에 선 프리드버그 같은 인물들이 있다. &quot;디리스킹은 국가 간 패권 투쟁&quot; 프린스턴대... ",
+        "link": "https://monthly.chosun.com/news/articleView.html?idxno=72398",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "중국, 미국에 갈륨 505㎏ 공급…3년 5개월 만에 수출길 열렸다 - 제민일보",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRUI3SGkzUTB3M2pOUkJwYVJQNkRGeV9JN2FXbjRmVE9WNUpPcWVtUDd6Qm1fN2FvOExQNExGMExwYlhKOEp6WjYyb1lYRU81Ny1iZXBEamJhQ2k3N01naVdYOXAzZHc?oc=5\" target=\"_blank\">중국, 미국에 갈륨 505㎏ 공급…3년 5개월 만에 수출길 열렸다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRUI3SGkzUTB3M2pOUkJwYVJQNkRGeV9JN2FXbjRmVE9WNUpPcWVtUDd6Qm1fN2FvOExQNExGMExwYlhKOEp6WjYyb1lYRU81Ny1iZXBEamJhQ2k3N01naVdYOXAzZHc?oc=5",
+        "published": "2026-12-20"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "中, 3년5개월 만에 '반도체 핵심소재' 갈륨 미국 수출…11월 505㎏ - 뉴시스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE56WERQYzRhWllSZEZManpnaC13Q0NoRC1JZk9YWGhoMjM3aEVHbTNMZ0JUSWtPUnBSQW1RbnV0UG5iM1VMSU4zZllYVlczYXVwS29sSG9PSjR6VkdvYUo2aTBGLVdmalUyZjRjWU43TlR2LXV2MUhTetIBeEFVX3lxTE56WERQYzRhWllSZEZManpnaC13Q0NoRC1JZk9YWGhoMjM3aEVHbTNMZ0JUSWtPUnBSQW1RbnV0UG",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56WERQYzRhWllSZEZManpnaC13Q0NoRC1JZk9YWGhoMjM3aEVHbTNMZ0JUSWtPUnBSQW1RbnV0UG5iM1VMSU4zZllYVlczYXVwS29sSG9PSjR6VkdvYUo2aTBGLVdmalUyZjRjWU43TlR2LXV2MUhTetIBeEFVX3lxTE56WERQYzRhWllSZEZManpnaC13Q0NoRC1JZk9YWGhoMjM3aEVHbTNMZ0JUSWtPUnBSQW1RbnV0UG5iM1VMSU4zZllYVlczYXVwS29sSG9PSjR6VkdvYUo2aTBGLVdmalUyZjRjWU43TlR2LXV2MUhTeg?oc=5",
+        "published": "2026-12-21"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "[오늘의 차트] \"탈중국? 더 공고해진 중국의 핵심광물 지배력\" - 뉴스핌",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vQjNUaXQ5MnZQd2ROZGZUUXE5RlpZbTBrMW12T2JjMmxHMEV5SExsMW5sR1R6U09wMDdfeURaYkhuVU9ta09HUDZ2aWFZNExNUkJjUFFVejJ2OWNl?oc=5\" target=\"_blank\">[오늘의 차트] \"탈중국? 더 공고해진 중국의 핵심광물 지배력\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vQjNUaXQ5MnZQd2ROZGZUUXE5RlpZbTBrMW12T2JjMmxHMEV5SExsMW5sR1R6U09wMDdfeURaYkhuVU9ta09HUDZ2aWFZNExNUkJjUFFVejJ2OWNl?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "공급망전쟁",
+        "title": "자동차부터 반도체까지 필수 광물…아연 공급망 지키는 고려아연의 페루 '승부수' - 전남일보|진일보",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4tSDA4TXZVck53Ml9qeEdKMFVjNzlCejQ1LVJiSVlGUmtnQUpaX0ZKVzVrNU9YSnF3TnFPbFBQaklKVEd4SHdlRFNJd0Zwam9PekRYc2k0cnpMRW5lcjFXTEdWZmFwSnRUdTRqVHhQOA?oc=5\" target=\"_blank\">자동차부터 반도체까지 필수 광물…아연 공급망 지키는 고려아연의 페루 '승부수'</a>&nbsp;&nbsp;<font color=\"#6f6f",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tSDA4TXZVck53Ml9qeEdKMFVjNzlCejQ1LVJiSVlGUmtnQUpaX0ZKVzVrNU9YSnF3TnFPbFBQaklKVEd4SHdlRFNJd0Zwam9PekRYc2k0cnpMRW5lcjFXTEdWZmFwSnRUdTRqVHhQOA?oc=5",
+        "published": "2026-12-21"
+      }
+    ],
+    "기술패권": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "[스페셜 인터뷰] 박원곤① &quot;규범의 시대 저물고 힘과 거래의 시대…한미...",
+        "summary": "특히 반도체 분야에서도 중국의 자체 기술 확보 노력이 이어지고 있다는 점을 지적했다. 그는 &quot;중국은 이른바... ▲김능구&gt; 미중 패권 경쟁, 특히 경제·기술 분야의 경쟁이 오히려 한국에 숨통을 틔워줬다는 이야기도 있다.... ",
+        "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751323",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "[2026 외교 5대뉴스 ⑤] 젠슨 황, 'AI황제 스캔들' 충격…전 세계 AI산업...",
+        "summary": "올해 미국과 중국의 패권 경쟁은 인공지능(AI) 반도체를 둘러싼 기술 통제와 글로벌 공급망 재편을 축으로 치열하게 전개됐다. 특히 전 세계 AI 칩 시장을 사실상 독점하고 있는 엔비디아의 젠슨 황 최고경영자(CEO)는... ",
+        "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751449",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "스스로 표적 쫓는 드론, 장애물 넘는 사족 로봇…미래 전장의 룰 바꾼다",
+        "summary": "미중 패권 경쟁이 격화하면서 미국이 중국산 제품에 대한 의존도를 낮추고 있는 점도 기술력을 갖춘 국내... (12개사), 반도체(11개사), 기타(17개사) 등 다양한 분야의 기업이 이름을 올렸다. 관련 기업들은 높아진 시장의... ",
+        "link": "https://n.news.naver.com/mnews/article/011/0004695618?sid=105",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "AI칩 수출통제법, 트럼프 서명만 남아… 中 &quot;단호히 반대&quot;",
+        "summary": "한국 반도체 기업에 반사이익을 가져올 것이라는 분석도 나온다. 미중 무역휴전 연장 협상이 진행 중인... 최근 수 주간 미 정가에서는 AI·반도체 패권 경쟁에서 대중(對中) 우위를 지켜야 한다는 위기감이 고조돼 왔다.",
+        "link": "https://n.news.naver.com/mnews/article/014/0005623224?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "국회도서관, 부동산·미중 기술 경쟁 등 주요 현안 담은 '올해의 책' 10권...",
+        "summary": "올해 선정 도서의 주요 주제는 부동산과 자산 불평등, 미·중 패권 및 반도체·인공지능(AI) 기술 경쟁, 데이터 경제와 서열화 등이다. 1인 가구 증가와 사회적 고립, 한반도 안보와 북핵 문제를 다룬 도서도 선정됐다. 경제... ",
+        "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891643",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "코스피 2.21% 하락 5천173선 마감…외국인 13일 연속 '팔자'",
+        "summary": "미국 연방 하원은 지난밤 중국의 첨단 인공지능(AI) 반도체와 관련 기술 접근을 차단하기 위한 수출통제 강화 법안을 만장일치로 가결했다. 트럼프 대통령의 서명만 남았고, 동맹국의 반도체 제조장비 수출통제... ",
+        "link": "https://www.gokorea.kr/news/articleView.html?idxno=890200",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "[아주경제 오늘의 뉴스 종합] 반도체가 이끄는 고성장…내년 경상흑자 ...",
+        "summary": "이번 법안에는 첨단 반도체 수출에 대한 의회의 감독 권한을 강화하는 'AI 감시법', 반도체 위치 추적 등 밀반출 방지 장치 마련을 의무화하는 '칩 보안법', 동맹국의 대중 반도체 제조장비 수출통제를 미국과 같은... ",
+        "link": "https://www.ajunews.com/view/20261222212335786",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "미, 중국 반도체 본격 ‘통제’나섰다…중국도 강력 대응",
+        "summary": "또, 최첨단 AI 반도체의 중국 수출을 최소 18개월간 금지하도록 명시했습니다. 특히 동맹국이 수출 통제에 동참하지 않으면, 해당 국가의 반도체 제조 장비 수출까지 미국이 직접 규제할 수 있도록 했습니다. 역대 가장... ",
+        "link": "https://n.news.naver.com/mnews/article/056/0012318438?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "테슬라, 500억원 규모 텍사스 보조금 확보…자율주행·AI 칩 개발 촉진",
+        "summary": "구축을 지원하기 위해 '텍사스 반도체 혁신 기금(Texas Semiconductor Innovation Fund, 이하 TSIF)'으로부터 보조금 4000만 달러(약 530억원)을 받는다. 테슬라가 받게 될 TSIF 보조금은 2023년 '텍사스 CHIPS법(Texas CHIPS Act)... ",
+        "link": "https://www.theguru.co.kr/news/article.html?no=111365",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "2030년 2.8조 달러 반도체 대전…'대외 불확실성' 커진 삼전닉스",
+        "summary": "미국 CHIPS 보조금을 확정받은 삼성전자(47.45억달러)와 SK하이닉스(4.58억달러 및 대출 5.7억달러)는... 내년도 정부안 반도체 지원사업 예산은 3조4154억원으로 올해(1조3401억원)보다 2.5배 늘었으나, 증가분... ",
+        "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307803",
+        "published": "2026-12-21"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "테슬라, 자체 80억 달러 투자하는 텍사스 칩 시설에 주 보조금 4,000만 달...",
+        "summary": "칩 설계를 넘어 시제품 제작과 공정 개발까지 직접 해보겠다는 구상이 주 정부 지원을 업고 구체화됐다.... 보조금 재원인 TSIF는 2023년 제정된 텍사스 반도체법(Texas CHIPS Act)에서 나왔다. 이 법으로 텍사스 칩스 사무국과... ",
+        "link": "https://www.wikitree.co.kr/articles/1184688",
+        "published": "2026-12-19"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "2027년 미국의 대외정책 전망과 한미동맹의 미래- 2027 세종 정세전망 &lt;...",
+        "summary": "중동전쟁에 투입된 해·공군 전력과 탄약 소요, 유럽에 대한 군사적 지원은 인도·태평양 전구에서 활용... 이후에는 반도체과학법(CHIPS and Science Act), 인플레이션감축법(IRA) 등 산업정책 관련 법률의 수정 및 이행 방식... ",
+        "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56136",
+        "published": "2026-12-19"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "마이크론, 자사주 매입 한도 48조원 확대…주주환원 강화",
+        "summary": "그간 마이크론은 미국 반도체지원법(CHIPS Act)에 따른 보조금을 받는 조건으로 자사주 매입에 제한을 받아왔다. 지난 9일 2년 만에 이 같은 제한이 풀렸다. 마이크론은 이날 실적 콘퍼런스콜에서 지난 9일부터 약... ",
+        "link": "https://n.news.naver.com/mnews/article/031/0001085157?sid=105",
+        "published": "2026-12-18"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "미중 AI 패권다툼에 중국기업 \"총알받이 되란 말이냐\" 우려 - 연합뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LY1BWRE1RS0NhZml5NzBveWItQS1FZWlLQkM1cGU1NHpLa0pLWlMyN3dzclhZMklJQUY0TGtXU0syZlp4WFZ5dnE3VFlDZmVLZW1FUU1nMnFZVHPSAWBBVV95cUxOZ2hXemRNTHJDYXRpRjYyRVRVbHFBdnJ6eUZucm56TGJuQ1FWV3R2YTZBMjBKc1FiNUZ4N2lkM1gwdEhuc1N2UlRCYW90djhlNTc4YWJUU09iWVlGUH",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LY1BWRE1RS0NhZml5NzBveWItQS1FZWlLQkM1cGU1NHpLa0pLWlMyN3dzclhZMklJQUY0TGtXU0syZlp4WFZ5dnE3VFlDZmVLZW1FUU1nMnFZVHPSAWBBVV95cUxOZ2hXemRNTHJDYXRpRjYyRVRVbHFBdnJ6eUZucm56TGJuQ1FWV3R2YTZBMjBKc1FiNUZ4N2lkM1gwdEhuc1N2UlRCYW90djhlNTc4YWJUU09iWVlGUHJrQW8?oc=5",
+        "published": "2026-12-17"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세 - 매일경제",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE40bm8yYm5BNmtkQmRPWHZLOXJFcmRKUEpmaDlsRkNLbUZxWk1IYjRuQVhJMU9nQ3JNVlFVeU9ESjJQQm01a3c?oc=5\" target=\"_blank\">미·중 다시 고래 싸움 … 韓반도체 새우 신세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40bm8yYm5BNmtkQmRPWHZLOXJFcmRKUEpmaDlsRkNLbUZxWk1IYjRuQVhJMU9nQ3JNVlFVeU9ESjJQQm01a3c?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가 - 강릉뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5\" target=\"_blank\">[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가</a>&nbsp;&nbsp;<font color",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "기술패권",
+        "title": "美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권 - OBC 뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTUItZnU5Q1dxem1lcmw1eFZwRVhvVXNyYjhSUDBqSTJxVWMtS2RObFdXV0wyeVlUb3Q3Qmg5QmtwYldsUS1FRm9NMkpidnZjcURaN0NxM1dlSEhoQW9ZSWRzZWwtTmZGVkE?oc=5\" target=\"_blank\">美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTUItZnU5Q1dxem1lcmw1eFZwRVhvVXNyYjhSUDBqSTJxVWMtS2RObFdXV0wyeVlUb3Q3Qmg5QmtwYldsUS1FRm9NMkpidnZjcURaN0NxM1dlSEhoQW9ZSWRzZWwtTmZGVkE?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "The US-China Chip War In Dates - Barron's",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE0xVVFEU1FXZW5hcTRKckRQNF9JcTNqMzgycWxpYkFqc1BpSk5CRENnYTQxcDZBbXpaRGdEamZPU2VuWFhOOUdrZGl1ZjE5SmVXbi1mamFqLVZTbVhhNVg5RUFnTzEtaF8yVDZqUGlEWVBGQ0pxN0Iw?oc=5\" target=\"_blank\">The US-China Chip War In Dates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xVVFEU1FXZW5hcTRKckRQNF9JcTNqMzgycWxpYkFqc1BpSk5CRENnYTQxcDZBbXpaRGdEamZPU2VuWFhOOUdrZGl1ZjE5SmVXbi1mamFqLVZTbVhhNVg5RUFnTzEtaF8yVDZqUGlEWVBGQ0pxN0Iw?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "US-China chip war: Is Europe caught in the crossfire? - DW.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1FfdlNsVExIVWhTcnBvbEdXUnJSOFFXMVJRbUNIM0dQVTdwSlNPRG9sT19uYmpZYk1vaG1PUWx5WHVsWnQzLVVNRTRzWHhIN0ZrS3Eya0FFWFhocXpzdjV4bmRhR2kzVFJPRENjRjMzSFp5clpGSGx1c1hQdUk3Vk0wcDNCaDdzdGFqNHdrREJMQQ?oc=5\" target=\"_blank\">US-China chip war: Is Europe ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1FfdlNsVExIVWhTcnBvbEdXUnJSOFFXMVJRbUNIM0dQVTdwSlNPRG9sT19uYmpZYk1vaG1PUWx5WHVsWnQzLVVNRTRzWHhIN0ZrS3Eya0FFWFhocXpzdjV4bmRhR2kzVFJPRENjRjMzSFp5clpGSGx1c1hQdUk3Vk0wcDNCaDdzdGFqNHdrREJMQQ?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5",
+        "published": "2026-12-18"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next? - South China Morning Post",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG1JM0Y1aENURm8wTzl2azNXT0NTTGpHUzRqd09yY1RHa3lTUDd0MHZ6ZlNpWUxtY0pCSVZLLVVtOUFQZDhmdVJONVJVNUc4M2RDWG9qcWJfcGM3d0pLelNCdXlOdzdRWGFhdE0tZ2VmU0pjT3FiZ25qaDFHMmRxWEZNeXZ5aGR5MlBEX3djN3FDUmhrRGlsamt1NmR6WkJTUThHMnY2Y3habk1zdjduTWxmQWREc1lhVG",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG1JM0Y1aENURm8wTzl2azNXT0NTTGpHUzRqd09yY1RHa3lTUDd0MHZ6ZlNpWUxtY0pCSVZLLVVtOUFQZDhmdVJONVJVNUc4M2RDWG9qcWJfcGM3d0pLelNCdXlOdzdRWGFhdE0tZ2VmU0pjT3FiZ25qaDFHMmRxWEZNeXZ5aGR5MlBEX3djN3FDUmhrRGlsamt1NmR6WkJTUThHMnY2Y3habk1zdjduTWxmQWREc1lhVGZN0gG7AUFVX3lxTFBYbUkzRjVoQ1RGbzBPOXZrM1dPQ1NMakdTNGp3T3JjVEdreVNQN3QwdnpmU2lZTG1jSkJJVkstVW05QVBkOGZ1Uk41UlU1RzgzZENYb2pxYl9wYzd3Skt6U0J1eU53N1FYYWF0TS1nZWZTSmNPcWJnbmpoMUcyZHFYRk15dnloZHkyUERfd2M3cUNSaGtEaWxqa3U2ZHpaQlNROEcydjZjeFpuTXN2N25NbGZBZERzWWFUZk0?oc=5",
+        "published": "2026-12-21"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?o",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+        "published": "2026-12-21"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "China vows measures against US laws to restrict AI chip exports - BBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5\" target=\"_blank\">China vows measures against US laws to restrict AI chip exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "기술패권",
+        "title": "House Unanimously Votes to Tighten Chip Export Restrictions - The New York Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5\" target=\"_blank\">House Unanimously Votes to Tighten Chip Export Restrictio",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
+        "published": "2026-12-22"
+      }
+    ],
+    "산업전략": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "&quot;R&amp;D 새로운 판과 철학 필요&quot;···3대 메가 프로젝트 성공 방안 토론",
+        "summary": "규모의 투자를 결정하고 국가 차원의 총력 지원에 나섰다. 막대한 자원을 투입하는 만큼 성공을 위해서는... 이에 AIDC 분과는 관련 소재·부품·장비(소부장) 공급망을 국산화하고, 국산 제품에 대한 국가 차원의 구매... ",
+        "link": "http://www.hellodd.com/news/articleView.html?idxno=114329",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "반도체부터 녹색산업·첨단바이오까지…충청권 경제 파급효과는",
+        "summary": "연관된 소부장 기업 112곳의 투자계획이 추가로 발굴됐다. 투자 규모만 약 23조 6000억 원에 달한다.... AI데이터센터 구축에 필요한 각종 장비와 기술의 국산화가 추진된다는 점도 지역기업들엔 새로운 기회다. 전국적으로... ",
+        "link": "https://n.news.naver.com/mnews/article/656/0000196306?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "더 세진 대중국 규제…삼전닉스에는 양날의 칼",
+        "summary": "설비투자(CAPEX) 증설이 쉽지 않다는 얘기거든요. (그렇게 되면) 중국의 값싼 물량 공세 이런 것들에 대한 우려가 감소하면서….] 한미반도체와 한화세미텍 등 소부장 기업들에 미칠 매출 영향도 당장은 제한적입니다. 현재... ",
+        "link": "https://n.news.naver.com/mnews/article/374/0000550882?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "에스엔디스플레이, 딥테크챌린지프로젝트에 선정",
+        "summary": "강소 소부장 기업과 ▲서울대 ▲KAIST ▲고려대학교 연구진에 글로벌 패널 수요기업인 ▲삼성디스플레이가 참여한다. 단순한 공동 연구를 넘어 원천소재 개발부터 장비·부품 국산화, 소자 제작, 수요기업의 양산 적용성... ",
+        "link": "https://n.news.naver.com/mnews/article/009/0005781489?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "반도체 전력·AIDC 지역 갈등…3대 위원회 공동대응 추진",
+        "summary": "연계 △소부장 국산화 △차세대 메모리 △AI 반도체·팹리스 △표준·경제 안보 등이 꼽혔다. 특히 기반 여건이 팹 가동 일정에 맞춰 확보되지 못하면 투자 일정 전체가 지연될 수 있다는 우려가 제기됐다. 워크숍에서는... ",
+        "link": "https://n.news.naver.com/mnews/article/421/0009359961?sid=105",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "美, 한국 등 동맹국에 방산물자 이전 규제 완화…내년 2월 시행",
+        "summary": "국무부는 이번 규제 개편이 글로벌 공급망에서 미국 방위산업의 경쟁력을 강화하고 미국산 방산물자와 국방 서비스의 판매 및 공급을 가속화하기 위한 것이라고 설명했다. 이에 따라 미국산 부품을 탑재한 한국산... ",
+        "link": "https://www.newspim.com/news/view/20261222001187",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "美, 한국 등 동맹국 방산 규제 완화…협력 확대 기대",
+        "summary": "미국이 한국을 비롯한 주요 동맹국에 대한 방산 물자 수출 규제를 완화한다. 미국산 부품이 들어간... 방위산업의 생산능력과 글로벌 공급망 경쟁력을 높인다는 전략을 추진해 왔다. 미 국무부는 “이번 개정은 최근... ",
+        "link": "https://n.news.naver.com/mnews/article/018/0006429572?sid=100",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "K-배터리·소재 신·증설 잇단 제동…전기차 캐즘 장기화에 '급브레이크...",
+        "summary": "경영전략을 수정하고 있다. 포항서 캐나다까지…양극재 증설 줄줄이 지연 22일(한국시간) 금융감독원... 게다가 국내업체들은 거대 시장 중국의 전동화 밸류체인과 공급망에서 세력이 약화된 지 오래다. 오히려 중국... ",
+        "link": "https://sateconomy.co.kr/news/view/1065615029899076",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "[미리보는 이데일리 신문] ‘닥치고 AI투자’ 부메랑 맞은 농슬라",
+        "summary": "격차 △종합 -아시아 배터리 못 끊는데…‘유럽산 우선’ 딜레마 빠진 EU -첫 국산 전투함 만들던 조선소... 경제정책방향 -반도체 호황에 2년 연속 3%대 성장 자신…내수 온기는 ‘물음표’ -자율주행 실증도시... ",
+        "link": "https://n.news.naver.com/mnews/article/018/0006429567?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "['황' 기자의 헬로스타트업] 돈은 늘었는데 투자 건수는 줄었다",
+        "summary": "광반도체 기업 옵토전자는 223억 원, 배터리용 파우치 필름을 만드는 에스비티엘첨단소재는 200억 원을... 2027년 전망, 늘어나는 마중물과 까다로워지는 선별 2027년에는 정책자금이 투자 시장의 버팀목이 될 전망이다.... ",
+        "link": "https://www.hellot.net/news/article.html?no=117351",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "[CES 2027①] 삼성·LG, 자체 휴머노이드 첫 선...중국산 아성 깬다",
+        "summary": "반면 일본과 유럽의 제조업이 쇠퇴한 가운데, 반도체·자동차·가전 등 하이테크 공장이 살아 있는 한국... 장시간 가동을 버틸 배터리 한계와 예기치 못한 오작동·해킹을 막을 안전·보안 통제 수단, 인건비를 대체할... ",
+        "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261995",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "산업전략",
+        "title": "안성시 '2026 안성을 빛낸 10대 뉴스' 투표서 교통 인프라 개선 1위",
+        "summary": "양성면 추곡리 일원에서는 지난 11월 시 최초의 민관합동 개발사업인 안성테크노밸리가 준공돼 반도체... 5위는 '현대차그룹 배터리 안성캠퍼스 연구시설 내년 가동' 소식이 차지했다. 6위에는 학생통학버스 운영과 야간... ",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2034277",
+        "published": "2026-12-22"
+      }
+    ],
+    "글로벌분석": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "EU, 美 반도체 수출통제 강화 추진에…&quot;이익 보호 조치 취할 것&quot;",
+        "summary": "유럽연합(EU)은 미국 의회를 통과한 반도체 수출통제 강화 법안에 대해 &quot;자국의 이익을 보호하기 위한... 반도체 공급망을 더욱 교란해 기존의 공급 부족을 악화시키고, 미국과 유럽을 비롯한 여러 경제권의 기업과 산업... ",
+        "link": "https://n.news.naver.com/mnews/article/421/0009360130?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "생태계 파괴는 신흥국, 수익 의존은 美·中…금융기관 환경 실사 필요성...",
+        "summary": "4% 신흥국 5곳에 집중…생태계 의존 매출은 미국·중국 편중 연구진은 투자 대상 기업이 사업장과 공급망에... 여러 국가와 산업에 자산을 분산하는 특성 때문이다. 보고서에 따르면 기업 활동으로 인한 생물다양성... ",
+        "link": "https://www.impacton.net/news/articleView.html?idxno=31237",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "유럽, 미 ‘반도체 수출통제법’ 통과에 반발…ASML “공급망 교란 우려...",
+        "summary": "미국 의회가 반도체 제조 장비 수출 통제를 강화하는, 이른바 ‘매치법’을 통과시키자 유럽연합(EU)과 유럽... 반도체 공급망을 더 교란하고 기존 공급 부족을 악화시켜 미국과 유럽, 다른 경제권의 기업과 산업에 영향을... ",
+        "link": "https://n.news.naver.com/mnews/article/056/0012318252?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "코스피, 2.2% 내린 5,173 마감…미 반도체 규제·금리 부담",
+        "summary": "비반도체 종목에 순환매가 유입됐다고 분석했다. 한화에어로스페이스는 방위사업청과 대공포 '천호' 추가 생산 계약을 체결했고, HD현대중공업은 차세대 이지스구축함의 해군 조기 인도를 발표했다.... ",
+        "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269994",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "수소차·반도체 혁신 가로막던 낡은 규제 걷어낸다",
+        "summary": "수소차와 반도체 등 미래산업의 혁신을 가로막던 낡은 규제가 개선된다. 한국경영자총협회는 지난 7월... 제조업 중심의 입주업종 규제와 까다로운 업종특례지구(네거티브존) 지정 요건으로 신산업 및 물류기업 유치와... ",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097970",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "경총 건의 규제 6건 수용…정부, 수소차·노후산단 ‘낡은 규제’ 푼다",
+        "summary": "이번 개선안에는 수소차, 반도체 등 첨단산업은 물론 노후 산업단지와 건설현장의 해묵은 규제를 정비하는 내용이 두루 담겼다. 가장 눈에 띄는 변화는 산업단지 입주업종 유연화다. 그동안 제조업 중심의 입주 규제와... ",
+        "link": "https://n.news.naver.com/mnews/article/658/0000164635?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "다시 뛰는 대구경제의 심장…성서산단, AI·로봇 품고 제2의 도약",
+        "summary": "특히 전통 제조업 중심의 성서산단에 로봇과 인공지능(AI)을 접목한 제조혁신이 본격화하고 있다는 점이... 기계 업종 역시 미국과 인도 등 주요국의 제조설비 수요 확대와 반도체 관련 물량 증가 등에 힘입어 가동률이... ",
+        "link": "https://www.yeongnam.com/web/view.php?key=20261222021008224",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "수출 1조달러 시대 연 반도체 투톱",
+        "summary": "SK하이닉스 메모리 경쟁력을 그룹 전반 성장으로 이어갈 전략도 짜놨다. 그룹 차원에서 AI 사업 시너지를... 이 회장은 연구진과 유리기판 등 차세대 소재·공정 개발 현황을 점검하고 일본 소재·부품·장비 기업과... ",
+        "link": "https://n.news.naver.com/mnews/article/024/0000110525?sid=101",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "중국의 반도체 굴기 막아라…미국이 꺼내든 냉전시대의 '기술 봉쇄'",
+        "summary": "이에 미국과 서방 국가들은 1949년 다자간 전략물자 수출통제 체제인 '코콤(CoCom)'을 구축했다. 소련과 동유럽... 첨단 반도체 생산에는 설계 기술부터 제조장비, 소재, 소프트웨어에 이르기까지 여러 국가의 기술이... ",
+        "link": "https://n.news.naver.com/mnews/article/047/0002540425?sid=104",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "[GS그룹 역할추적]① 허태수 AI 데이터센터 착공… 홍순기 사업협력·이...",
+        "summary": "GS칼텍스에서는 김성민 대표가 생산과 안전을, GS건설에서는 김태진 대표가 안전 전략을 담당한다.... LS일렉트릭의 전력 공급 설비와 LG전자의 냉각 기술, AI 서버와 데이터센터 운영에 필요한 장비를 살폈다. 허... ",
+        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088045",
+        "published": "2026-12-22"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "글로벌 미래전략산업 현황분석: 반도체 - KDI 경제교육정보센터",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5\" target=\"_blank\">글로벌 미래전략산업 현황분석: 반도체</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KDI 경제교육정보센터</font>",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5",
+        "published": "2026-12-19"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "'광물의 나라' 페루 잡아라…한국이 확보한 10년의 공급망 - 연합인포맥스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5jdXpILUpvMGdzeFhJMFpJM2kwNkN1MGVQTTJ3YS03V3NQbS1fUnR2WllkbHhWckZUS2MxNE00WGZMa0JWZzI2VnRzZFZ1NW5XZUxHZ01iZEladkhsLVpTX3otakl6dTdDWVFNUGpPUnU?oc=5\" target=\"_blank\">'광물의 나라' 페루 잡아라…한국이 확보한 10년의 공급망</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jdXpILUpvMGdzeFhJMFpJM2kwNkN1MGVQTTJ3YS03V3NQbS1fUnR2WllkbHhWckZUS2MxNE00WGZMa0JWZzI2VnRzZFZ1NW5XZUxHZ01iZEladkhsLVpTX3otakl6dTdDWVFNUGpPUnU?oc=5",
+        "published": "2026-12-18"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "태양광 공급망 재편, 국내 제조업에 새로운 햇볕 제공하나 - 산업일보",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTFBBWVFwOU9wVUQ5UEhpM2RENkgzSUh5azh2cWZHd2ZwSzdrakhSWkRvWXRWeXBSVnlkYm54UlJ1WFg1NUI0?oc=5\" target=\"_blank\">태양광 공급망 재편, 국내 제조업에 새로운 햇볕 제공하나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산업일보</font>",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBWVFwOU9wVUQ5UEhpM2RENkgzSUh5azh2cWZHd2ZwSzdrakhSWkRvWXRWeXBSVnlkYm54UlJ1WFg1NUI0?oc=5",
+        "published": "2026-12-19"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌분석",
+        "title": "미국 LNG 수출 2027년 27% 확대 전망…글로벌 가스시장 공급망 재편 가속 - 에너지데일리",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9GX2VwV2l3ZWR0Z3FaMXlFakp2NjBjTDA3b0FSS2Z2dk5YbmpIWU9wUzhNZW9nYUlpcWhzWWxiT25HNXE0VDVjTlpTdE51aG92VTViOWE0X0RudXAzODZQZU9KNWFrWU1BMGo1WnlGX3FlUQ?oc=5\" target=\"_blank\">미국 LNG 수출 2027년 27% 확대 전망…글로벌 가스시장 공급망 재편 가속</a>&nbsp;&nbsp;<font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GX2VwV2l3ZWR0Z3FaMXlFakp2NjBjTDA3b0FSS2Z2dk5YbmpIWU9wUzhNZW9nYUlpcWhzWWxiT25HNXE0VDVjTlpTdE51aG92VTViOWE0X0RudXAzODZQZU9KNWFrWU1BMGo1WnlGX3FlUQ?oc=5",
+        "published": "2026-12-21"
+      }
+    ]
+  }
+}
