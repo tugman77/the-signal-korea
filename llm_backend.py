@@ -222,7 +222,9 @@ def call_tool(request_params: dict, tool_name: str, effort: str = "") -> dict:
         _t0 = _time.time()
         try:
             proc = subprocess.run(
-                [CLAUDE_CLI, "-p", full_prompt,
+                # 프롬프트는 표준입력으로 넘긴다. 명령줄 인자로 넘기면 리눅스(클라우드)에서
+                # 한 인자 128KB 제한에 걸려 "Argument list too long"으로 실패한다(2026-12-21~22).
+                [CLAUDE_CLI, "-p",
                  "--output-format", "json",
                  "--model", CLAUDE_CODE_MODEL,
                  # 구조화 JSON 생성에 도구가 필요 없다. 프롬프트로만 금지하면 모델이
@@ -234,7 +236,7 @@ def call_tool(request_params: dict, tool_name: str, effort: str = "") -> dict:
                  # 기본값으로 두면 사고 토큰이 폭주한다 — 같은 실패 응답에서 출력이
                  # 75,532토큰(기대치의 약 10배)까지 부풀어 rc=1로 끝났다.
                  "--effort", effort or CLAUDE_CODE_EFFORT],
-                capture_output=True, text=True, timeout=CLAUDE_CODE_TIMEOUT,
+                input=full_prompt, capture_output=True, text=True, timeout=CLAUDE_CODE_TIMEOUT,
                 cwd=CLAUDE_CODE_CWD,
             )
         except subprocess.TimeoutExpired:

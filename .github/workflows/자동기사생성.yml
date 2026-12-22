@@ -58,6 +58,8 @@ jobs:
         env:
           # 구독코인 전용 (2026-10-13) — API코인 미사용. 로컬과 같은 llm_backend 구독 경로
           LLM_BACKEND: claude_code
+          # 클라우드에는 Codex가 없다 — 처음부터 Claude로 쓴다 (2026-12-22)
+          LLM_WRITER: claude
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_CODE_TIMEOUT: "1800"
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
