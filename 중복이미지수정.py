@@ -8,7 +8,7 @@
   2. 각 그룹에서 1장만 유지, 나머지는 교체 대상
   3. 교체는 기사 카테고리별 Unsplash 풀에서 선택 → 다운로드 후 MD5가
      '이미 확정된 모든 이미지 해시'와 겹치면 다음 후보로 넘어감(전역 중복 0 보장)
-  4. 풀 소진/실패 시 DALL-E 3 AI 이미지 생성으로 고유 이미지 확보
+  4. 풀 소진/실패 시 picsum(파일명 시드)로 반드시 고유 이미지 확보
 API 키 불필요 (Unsplash 이미지 CDN 직접 URL 사용).
 """
 from __future__ import annotations
@@ -144,12 +144,13 @@ def main():
         cat = article_cat.get(key, '글로벌분석')
         dest = os.path.join(IMAGES_DIR, fname)
 
-        # 후보 순서: 해당 카테고리 풀 → 다른 카테고리 풀 → DALL-E 3 AI 생성
+        # 후보 순서: 해당 카테고리 풀 → 다른 카테고리 풀 → picsum(고유 시드 여러 개)
         candidates = list(BIG_POOL.get(cat, []))
         for c, ids in BIG_POOL.items():
             if c != cat:
                 candidates += ids
         candidate_urls = [UNSPLASH_BASE.format(id=i) for i in candidates]
+        candidate_urls += [f"https://picsum.photos/seed/{key}-{n}/800/450" for n in range(5)]
 
         print(f"교체: {fname} [{cat}]")
         done = False
@@ -163,27 +164,11 @@ def main():
             with open(dest, 'wb') as f:
                 f.write(data)
             used_hashes.add(h)
-            print(f"   ✅ unsplash 확정 (md5={h[:8]})")
+            src = "picsum" if "picsum" in url else "unsplash"
+            print(f"   ✅ {src} 확정 (md5={h[:8]})")
             ok += 1
             done = True
             break
-        # Unsplash 풀 소진 시 DALL-E 3 폴백
-        if not done:
-            try:
-                import 이미지소스
-                kw = cat or "semiconductor materials industry"
-                data = 이미지소스.fetch_dalle(kw)
-                if data:
-                    h = md5_bytes(data)
-                    if h not in used_hashes:
-                        with open(dest, 'wb') as f:
-                            f.write(data)
-                        used_hashes.add(h)
-                        print(f"   ✅ dalle 확정 (md5={h[:8]})")
-                        ok += 1
-                        done = True
-            except Exception as e:
-                print(f"   → DALL-E 폴백 실패: {e}")
         if not done:
             print(f"   ❌ 실패 — 원본 유지: {fname}")
 
