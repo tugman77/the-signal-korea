@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:23:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:24:35 +0900</lastBuildDate>
+    <item>
+      <title>거니슨 구리 개발, 제련 우회 기술 시험 확대</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-26-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-26-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>거니슨이 2027년 구리 자원량 평가와 다른 광산 원료의 처리 시험을 추진한다. 해외 제련 의존을 낮추려는 구상이지만 생산 규모와 비용은 아직 확정되지 않았다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>KSM 환경지정 회복, 개발 확정은 남았다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-26-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-26-1.html</guid>
+      <category>글로벌분석</category>
+      <description>시브리지골드의 KSM 금·구리 사업이 환경평가 인증의 만료를 피할 지위를 되찾았다. 원주민 측이 새 소송을 준비하고 있어 개발의 법적 불확실성은 남아 있다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>하이닉스 100억달러 펀드, 설비투자와 다르다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-26-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-26-2.html</guid>
+      <category>산업전략</category>
+      <description>SK하이닉스가 AI·반도체 펀드에 100억달러를 출자한다고 공시했다. 외부 펀드를 통한 간접투자로, 구체적인 투자처와 국내 소부장에 돌아갈 자금은 아직 정해지지 않았다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>LG·LS 전구체 협력, 미국 셀 시험대로</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-25-0.html</link>
@@ -222,30 +246,6 @@
       <category>기술패권</category>
       <description>SK하이닉스가 저장 셀을 공통으로 활용하고 주변회로를 용도별로 설계하는 AI 메모리 플랫폼을 제안했다. 개발 방향은 제시됐지만 구체적인 제품 출시 일정은 확인되지 않았다.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>피지티 리튬염 두 배 증설, 계약의 조건</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>피지티가 장기 공급계약을 바탕으로 군산 리튬염 생산능력을 두 배로 늘린다. 계약물량 상단이 실제 출하와 수익으로 이어질지는 남아 있다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>이온주입 장비 국산화, 협력사 연결의 변수</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-1.html</guid>
-      <category>기술패권</category>
-      <description>SK하이닉스가 나인벨의 이온주입 장비 성능을 검증하고 있다. 생산성 개선은 설계상 기대치이며 협력사의 중국 사업 연계도 변수다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>마이크론 차량용 LPDDR6, 샘플 다음은</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-15-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-15-2.html</guid>
-      <category>산업전략</category>
-      <description>마이크론이 차량용 LPDDR6 검증 샘플을 먼저 내놓으며 자동차 시장을 겨냥했다. 까다로운 인증을 넘어 양산 공급으로 이어질지는 미정이다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
