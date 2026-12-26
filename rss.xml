@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:24:35 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:21:37 +0900</lastBuildDate>
+    <item>
+      <title>러시아 LNG 막는 유럽, 한국은 계약 예외</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-27-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-27-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>EU가 2027년 1월부터 러시아산 LNG 장기계약 물량의 수입도 금지한다. 한국은 사할린 기존 계약의 예외를 확보했지만 대체 물량 경쟁에 따른 가격 영향은 남아 있다.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>HBM 엔비디아 비중 43% 전망의 의미</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-27-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-27-1.html</guid>
+      <category>기술패권</category>
+      <description>옴디아는 2027년 HBM 수요에서 엔비디아 비중이 43%로 낮아질 것으로 전망했다. 고객 구성 변화와 차세대 제품 경쟁이 맞물리지만 공급사 순위 역전은 아직 전망이다.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>철강 물량 반등, 전력·AI용 제품에 돌파구</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-27-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-27-2.html</guid>
+      <category>산업전략</category>
+      <description>국내 철강업계의 올해 생산·내수·수출 물량이 늘었지만 과거 수준의 회복에는 못 미쳤다. 전력기기·AI 데이터센터용 제품 확대가 진행 중이나 업황 전반의 수익성 개선은 불확실하다.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>거니슨 구리 개발, 제련 우회 기술 시험 확대</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-26-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>삼성전자·SK하이닉스·마이크론이 평면 D램의 물리적 한계를 돌파할 입체(3D) D램 상용화 로드맵을 구체화하고 있다. 2028년 중간 단계, 2030~2031년 본격 양산이 목표이지만 초정밀 식각·신소재 공급망 확보가 상용화 시점을 결정하는 변수로 꼽힌다.</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>텅코 재활용시설 확장, 텅스텐 원료까지 바꾼다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>미국 텅코가 3300만달러 이상을 투입하는 텅스텐 회수·정제 확장 사업의 새 시설을 열었다. 방산 원산지 제한에 대응하는 투자지만 생산능력 수치는 공개되지 않았다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>LG이노텍 기판 3조 투자, 장기계약은 협의 중</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-1.html</guid>
-      <category>산업전략</category>
-      <description>LG이노텍이 국내외 반도체 기판 생산 확대와 설비 고도화에 3조원을 투자한다. AI 서버용 장기공급계약과 고객 선급금 활용은 아직 협의 단계다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>하이닉스 메모리 플랫폼, 셀은 공통·회로는 맞춤</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-16-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-16-2.html</guid>
-      <category>기술패권</category>
-      <description>SK하이닉스가 저장 셀을 공통으로 활용하고 주변회로를 용도별로 설계하는 AI 메모리 플랫폼을 제안했다. 개발 방향은 제시됐지만 구체적인 제품 출시 일정은 확인되지 않았다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
