@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:21:37 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:23:09 +0900</lastBuildDate>
+    <item>
+      <title>일본 프로브카드 증설, HBM 검사의 경쟁</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-28-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-28-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>일본마이크로닉스가 생산 거점 확보와 투자자금 확대에 나섰다. 국내 업체들도 HBM 검사 부품 인증을 추진하지만 실제 공급 확대 시점은 확인되지 않았다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 웨이퍼 증설, 광반도체 제조도 넓힌다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-28-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-28-1.html</guid>
+      <category>기술패권</category>
+      <description>중국에서 웨이퍼 증설과 실리콘 포토닉스 제조 기반 투자가 이어졌다. 발표된 생산능력이 실제 공급과 고객 채택으로 이어지는 시점은 남아 있다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>현대차 현지생산 확대, 국내 부품의 빈자리</title>
+      <link>https://www.thesignalkorea.co.kr/news/2026-12-28-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-28-2.html</guid>
+      <category>산업전략</category>
+      <description>현대차가 북미 부품 현지화 목표를 높인 가운데 자동차·부품 수출 전망이 약해졌다. 해외 생산 확대가 국내 협력사 매출로 연결될지는 불확실하다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>러시아 LNG 막는 유럽, 한국은 계약 예외</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-27-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>효성중공업·HD현대일렉트릭·LS일렉트릭의 수주잔고 합계가 2026년 9월 말 기준 44조1318억원으로, 연초 대비 48.2% 늘었다. AI 데이터센터와 전력망 투자 확대가 대형 변압기·전선 전반으로 수혜를 확산시켰으며, 대규모 수주가 매출로 인식되는 시점이 실적의 다음 분기점이 될 전망이다.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>G20 미중 만찬, 반도체 협력 신호와 휴전 셈법</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-0.html</guid>
-      <category>기술패권</category>
-      <description>트럼프 대통령과 시진핑 주석이 12월 15일 마이애미 G20 계기 만찬에서 AI 반도체 협력을 논의했다. 중국 외교부는 협력 합의를 발표했으나 미국 측 공식 입장은 나오지 않았고, 1월 10일 무역휴전 만료를 앞두고 구체적 합의는 확인되지 않았다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미 국방부가 석탄으로 흑연 만드는 스타트업에 베팅한 이유</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-1.html</guid>
-      <category>공급망전쟁</category>
-      <description>미국 소재 스타트업 테리온이 석탄에서 합성흑연을 생산하는 기술 상용화를 위해 미 국방부(전쟁부) 지원 1,650만 달러와 민간 투자 1,325만 달러를 확보했다. 2028년 연간 3,000톤 초기 상용 플랜트를 목표로 하지만, 중국이 장악한 흑연 공급망을 대체하기까지는 단계적 검증이 남아 있다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>입체 D램 2030년 경쟁, 세 회사의 서로 다른 길</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-17-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-17-2.html</guid>
-      <category>산업전략</category>
-      <description>삼성전자·SK하이닉스·마이크론이 평면 D램의 물리적 한계를 돌파할 입체(3D) D램 상용화 로드맵을 구체화하고 있다. 2028년 중간 단계, 2030~2031년 본격 양산이 목표이지만 초정밀 식각·신소재 공급망 확보가 상용화 시점을 결정하는 변수로 꼽힌다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
