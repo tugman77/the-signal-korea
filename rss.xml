@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:24:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:25:53 +0900</lastBuildDate>
+    <item>
+      <title>미국 정제구리 관세, 가격 격차 키웠다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-01-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-01-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>미국이 2027년 1월 1일부터 정제구리에 15% 수입관세를 부과한다. 거래소 가격이 급등했지만 국가별 예외와 추가 적용 품목은 아직 정해지지 않았다.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>중국 식각챔버 2000개, 양산 경쟁 넓힌다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-01-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-01-1.html</guid>
+      <category>기술패권</category>
+      <description>중국 AMEC가 프리모 나노바 식각장비의 반응 챔버 누적 출하 2000개 돌파를 발표했다. 양산 적용은 늘고 있지만 최첨단 공정의 기술 동등성을 입증한 것은 아니다.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>선박 발전엔진, AI 데이터센터로 간다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-01-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-01-2.html</guid>
+      <category>산업전략</category>
+      <description>HD현대중공업의 힘센엔진이 미국 AI 데이터센터 관련 수주 1조5831억원을 확보했다. 선박 기술의 육상 확장이 진행 중이지만 계약별 가동 성과는 자료에서 확인되지 않았다.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>중국, 로봇 수출통제 발효…AI 공급망 압박 카드 현실화</title>
       <link>https://www.thesignalkorea.co.kr/news/2026-12-31-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업전략</category>
       <description>제12차 전력수급기본계획 수립 과정에서 반도체·데이터센터 투자 반영 후 전력 수요 전망이 크게 높아졌다. 사업 실현 가능성과 효율 개선에 대한 판단이 달라 최종 수치는 아직 정해지지 않았다.</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미의회 반도체 수출통제 3법, 한국 투트랙 종언</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-0.html</guid>
-      <category>기술패권</category>
-      <description>미국 상·하원이 반도체 수출통제 패키지를 만장일치로 통과시키며 삼성전자·SK하이닉스의 미·중 분업 구조가 근본부터 흔들리게 됐다. 트럼프 대통령 서명 여부와 중국의 맞대응 수위가 향후 국면을 가를 변수로 남아 있다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>중국 갈륨 대미 재개, 자체 생산 경쟁 본격화</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-1.html</guid>
-      <category>공급망전쟁</category>
-      <description>중국이 약 1년 만에 대미 갈륨 수출을 재개했으나 지난 11월 수출량은 505kg으로 미국 연간 수입량의 2% 수준에 그쳤다. 미국·한국·유럽이 자체 생산 체계 구축에 나서고 있으나 대부분 2028년 이후 가동 예정으로 공급 불확실성은 단기간 해소되기 어렵다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>OECD '탈중국 착각'…한국 광물 규제 노출 OECD 2위</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-22-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-22-2.html</guid>
-      <category>글로벌분석</category>
-      <description>OECD가 12월 보고서에서 서방의 공급망 다변화 노력에도 중국의 핵심광물 지배력이 오히려 강화되고 있다고 분석했다. 한국은 핵심광물 수입의 21.6%가 교역 상대국 수출 규제에 노출돼 주요 산업국 가운데 두 번째로 높은 수준으로 나타났다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
