@@ -6,7 +6,31 @@
     <atom:link href="https://www.thesignalkorea.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>글로벌 기술·산업 패권 뉴스를 분석해 한국 산업의 승자·패자·액션을 짚는 인텔리전스 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:25:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:28:31 +0900</lastBuildDate>
+    <item>
+      <title>피니스 리튬광산, 재가동 뒤 지하 확장 추진</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-02-0.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-02-0.html</guid>
+      <category>공급망전쟁</category>
+      <description>코어리튬이 호주 BP33 지하광산의 운영기간을 4년에서 12년으로 늘리는 확장을 추진한다. 생산은 재개됐지만 확장안은 환경 검토 단계다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>화유코발트, EU 전략광산 기업 인수 협상</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-02-1.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-02-1.html</guid>
+      <category>공급망전쟁</category>
+      <description>화유코발트가 나미비아 우이스 광산을 운영하는 안드라다 인수를 협상 중이다. EU 전략 프로젝트 지정 뒤 나온 거래로, 인수 성사는 미정이다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>용인 반도체 용수 가동, 팹 투자 실행 잇는다</title>
+      <link>https://www.thesignalkorea.co.kr/news/2027-01-02-2.html</link>
+      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2027-01-02-2.html</guid>
+      <category>산업전략</category>
+      <description>용인반도체클러스터의 첫 두 팹에 물을 공급할 시설이 가동됐다. 용수 기반은 마련됐지만 장비 반입과 제품 수출은 앞으로의 일정이다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미국 정제구리 관세, 가격 격차 키웠다</title>
       <link>https://www.thesignalkorea.co.kr/news/2027-01-01-0.html</link>
@@ -222,30 +246,6 @@
       <category>공급망전쟁</category>
       <description>한국 반도체 공정에 필수적인 질량유량조절기(MFC)의 납기가 최근 50~60주로 늘었다. 일본산 부품 의존과 중국 원재료 의존이 겹친 이중 취약 구조가 AI 반도체 투자 붐 속에서 다시 드러났으며, 국내 대체 공급망이 아직 충분히 갖춰지지 않은 상태다.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>브라질 희토류 두 사업, 인허가 판결 갈렸다</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-23-0.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-23-0.html</guid>
-      <category>공급망전쟁</category>
-      <description>브라질 법원이 희토류 사업 두 곳의 환경 인허가 심사 재개에 서로 다른 결정을 내렸다. 중국 밖 공급원 확대와 관련된 사업이지만, 법적 분쟁과 인수 승인 조건은 남아 있다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>호주 리튬 가격전망 하향, 공급 증가의 역설</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-23-1.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-23-1.html</guid>
-      <category>공급망전쟁</category>
-      <description>호주 정부가 2027년 스포듀민 가격 전망을 석 달 만에 크게 낮췄다. 광산 공급보다 수요가 많다는 전망도 함께 나왔지만, 재활용과 재고를 제외한 비교여서 공급 부족을 단정하기 어렵다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>데이터센터 전력 전망, 투자계획과 가동의 간극</title>
-      <link>https://www.thesignalkorea.co.kr/news/2026-12-23-2.html</link>
-      <guid isPermaLink="true">https://www.thesignalkorea.co.kr/news/2026-12-23-2.html</guid>
-      <category>산업전략</category>
-      <description>제12차 전력수급기본계획 수립 과정에서 반도체·데이터센터 투자 반영 후 전력 수요 전망이 크게 높아졌다. 사업 실현 가능성과 효율 개선에 대한 판단이 달라 최종 수치는 아직 정해지지 않았다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
